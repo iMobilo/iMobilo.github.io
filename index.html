@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REPAIRS 🛠️ WATCHES ⌚ PHONES 📞 COMPUTERS 🖥️ iMobilo — Rīga, Brīvības iela 45</title>
+  <meta name="description" content="Pulksteņu, telefonu, planšetdatoru un datoru remonts Rīgā, Brīvības ielā 45. Bateriju maiņa no 10 EUR, ekrānu un plašu remonts, BGA lodēšana, BIOS programmēšana." />
+  <meta property="og:title" content="REPAIRS WATCHES PHONES COMPUTERS iMobilo — Rīga" />
+  <meta property="og:description" content="Pulksteņu, telefonu, planšetu un datoru remonts Rīgā (Brīvības iela 45). Ātra saziņa WhatsApp: +371 29 207 192." />
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1emS_P1Y3P6HoqF2k412TScsl4AUQdD72" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body { font-family: 'Inter', sans-serif; background-color: #090d16; color: #f1f5f9; }
+    .glass-card { background: rgba(17, 24, 39, 0.85); border: 1px solid rgba(55, 65, 81, 0.7); backdrop-filter: blur(12px); }
+    .cat-btn { transition: all 0.25s ease; }
+    .cat-btn.active-watch { border-color: #f59e0b; background: rgba(245, 158, 11, 0.12); box-shadow: 0 0 25px rgba(245, 158, 11, 0.18); }
+    .cat-btn.active-phone { border-color: #38bdf8; background: rgba(56, 189, 248, 0.12); box-shadow: 0 0 25px rgba(56, 189, 248, 0.18); }
+    .cat-btn.active-pc { border-color: #10b981; background: rgba(16, 185, 129, 0.12); box-shadow: 0 0 25px rgba(16, 185, 129, 0.18); }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 glass-card border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/d/1emS_P1Y3P6HoqF2k412TScsl4AUQdD72"
+             onerror="this.src='https://drive.google.com/thumbnail?id=1emS_P1Y3P6HoqF2k412TScsl4AUQdD72&sz=w200'"
+             alt="iMobilo Logo"
+             class="w-11 h-11 rounded-xl object-cover border border-slate-700 bg-slate-900" />
+        <div>
+          <div class="font-extrabold text-sm sm:text-base tracking-tight text-white">
+            REPAIRS 🛠️ WATCHES ⌚ PHONES 📞 COMPUTERS 🖥️ <span class="text-amber-400">iMobilo</span>
+          </div>
+          <div class="text-xs text-slate-400 flex items-center gap-2">
+            <span>Brīvības iela 45, Rīga, LV-1050</span>
+            <span>•</span>
+            <span id="live-status" class="font-medium text-emerald-400"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <div class="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800" role="group">
+          <button onclick="setLang('lv')" id="lang-lv" class="px-2.5 py-1 text-xs font-semibold rounded-md transition">LV</button>
+          <button onclick="setLang('en')" id="lang-en" class="px-2.5 py-1 text-xs font-semibold rounded-md transition">EN</button>
+          <button onclick="setLang('uk')" id="lang-uk" class="px-2.5 py-1 text-xs font-semibold rounded-md transition">UK</button>
+        </div>
+        <a id="header-wa-btn" href="#" target="_blank" rel="noopener"
+           class="bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg flex items-center gap-1.5 transition">
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Three Interactive Category Cards -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-8 space-y-10">
+    <section class="text-center max-w-3xl mx-auto space-y-3">
+      <h1 id="hero-title" class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight"></h1>
+      <p id="hero-subtitle" class="text-slate-400 text-sm sm:text-base"></p>
+    </section>
+
+    <!-- 3 Category Switcher Cards -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4" id="category-cards">
+      <button onclick="selectCategory('watch')" id="card-watch"
+              class="cat-btn active-watch glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer">
+        <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-2xl shrink-0">⌚</div>
+        <div>
+          <h2 id="cat-watch-title" class="font-bold text-lg text-white"></h2>
+          <p id="cat-watch-desc" class="text-xs sm:text-sm text-slate-400 mt-1"></p>
+        </div>
+      </button>
+
+      <button onclick="selectCategory('phone')" id="card-phone"
+              class="cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer">
+        <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-2xl shrink-0">📱</div>
+        <div>
+          <h2 id="cat-phone-title" class="font-bold text-lg text-white"></h2>
+          <p id="cat-phone-desc" class="text-xs sm:text-sm text-slate-400 mt-1"></p>
+        </div>
+      </button>
+
+      <button onclick="selectCategory('pc')" id="card-pc"
+              class="cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer">
+        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-2xl shrink-0">💻</div>
+        <div>
+          <h2 id="cat-pc-title" class="font-bold text-lg text-white"></h2>
+          <p id="cat-pc-desc" class="text-xs sm:text-sm text-slate-400 mt-1"></p>
+        </div>
+      </button>
+    </section>
+
+    <!-- Dynamic Service Section -->
+    <section id="panel-watch" class="space-y-8">
+      <!-- Watch Brands -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 id="watch-brands-heading" class="text-xl font-bold text-white"></h3>
+            <p id="watch-brands-sub" class="text-xs sm:text-sm text-slate-400"></p>
+          </div>
+          <input type="text" id="search-watch-brand" oninput="renderWatchBrands()"
+                 class="bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 w-full sm:w-64" />
+        </div>
+        <div id="watch-brands-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- Watch Batteries Catalog (41 types) -->
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div>
+            <h3 id="batteries-heading" class="text-xl font-bold text-white"></h3>
+            <p id="batteries-sub" class="text-xs sm:text-sm text-slate-400"></p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="filter-battery-type" onchange="renderBatteries()"
+                    class="bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500">
+              <option value="ALL">All / Visas / Усі</option>
+              <option value="SR">SR (Silver Oxide 1.55V)</option>
+              <option value="CR">CR (Lithium 3V)</option>
+              <option value="LR">LR (Alkaline 1.5V)</option>
+              <option value="SOLAR">Solar / Eco-Drive (CTL / MT)</option>
+            </select>
+            <input type="text" id="search-battery" oninput="renderBatteries()"
+                   class="bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 w-full sm:w-60" />
+          </div>
+        </div>
+        <div id="batteries-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Phones & Tablets Panel -->
+    <section id="panel-phone" class="hidden space-y-8">
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 id="phone-brands-heading" class="text-xl font-bold text-white"></h3>
+            <p id="phone-brands-sub" class="text-xs sm:text-sm text-slate-400"></p>
+          </div>
+          <input type="text" id="search-phone-brand" oninput="renderPhoneBrands()"
+                 class="bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-sky-500 w-full sm:w-64" />
+        </div>
+        <div id="phone-brands-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <h3 id="phone-services-heading" class="text-xl font-bold text-white"></h3>
+        <div id="phone-services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- Computers & Laptops Panel -->
+    <section id="panel-pc" class="hidden space-y-8">
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 id="pc-brands-heading" class="text-xl font-bold text-white"></h3>
+            <p id="pc-brands-sub" class="text-xs sm:text-sm text-slate-400"></p>
+          </div>
+          <input type="text" id="search-pc-brand" oninput="renderPcBrands()"
+                 class="bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500 w-full sm:w-64" />
+        </div>
+        <div id="pc-brands-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3"></div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5 sm:p-6 space-y-4">
+        <h3 id="pc-services-heading" class="text-xl font-bold text-white"></h3>
+        <div id="pc-services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- Location, Working Hours & Reviews -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="glass-card rounded-2xl p-6 space-y-4">
+        <h3 id="hours-heading" class="text-xl font-bold text-white"></h3>
+        <p class="text-sm text-slate-300">📍 <strong>Brīvības iela 45, Centra rajons, Rīga, LV-1050</strong></p>
+        <div id="schedule-list" class="space-y-1.5 text-sm"></div>
+        <div class="pt-2 flex flex-wrap gap-3">
+          <a href="https://maps.google.com/maps?cid=17063052797901337050" target="_blank" rel="noopener"
+             id="btn-maps" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl border border-slate-700 transition"></a>
+          <a href="https://search.google.com/local/writereview?placeid=ChIJHzEvj83P7kYR2vGkoh0kzOw" target="_blank" rel="noopener"
+             id="btn-review" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-bold px-4 py-2.5 rounded-xl transition"></a>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl overflow-hidden min-h-[280px]">
+        <iframe title="Google Maps Brīvības iela 45 Rīga"
+                src="https://www.google.com/maps?q=Br%C4%ABv%C4%ABbas+iela+45,+R%C4%ABga,+LV-1050&output=embed"
+                class="w-full h-full min-h-[280px] border-0" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="floating-wa" href="#" target="_blank" rel="noopener"
+     class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 transition">
+    <span>💬 WhatsApp</span>
+  </a>
+
+  <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+    © 2026 REPAIRS 🛠️ WATCHES ⌚ PHONES 📞 COMPUTERS 🖥️ iMobilo • Brīvības iela 45, Rīga • WhatsApp: +371 29 207 192
+  </footer>
+
+  <script>
+    const WA_PHONE = "37129207192";
+    let currentLang = "lv";
+    let currentCategory = "watch";
+
+    const watchBrands = [
+      "Casio","Seiko","Citizen","Orient","Lorus","Pulsar","Q&Q","Tissot","Certina","Longines",
+      "Rado","Omega","Breitling","TAG Heuer","Frederique Constant","Maurice Lacroix","Raymond Weil",
+      "Swatch","Atlantic","Candino","Adriatica","Victorinox","Wenger","Roamer","Edox","Fossil",
+      "Diesel","Michael Kors","Emporio Armani","Calvin Klein","Guess","Hugo Boss","Tommy Hilfiger",
+      "Skagen","Timex","Festina","Poljot","Raketa","Vostok"
+    ];
+
+    const watchBatteries = [
+      { code: "SR416SW / 337", type: "SR", price: "10 EUR", models: "Ultra-slim quartz dress watches (Citizen, Seiko, Tissot, Longines)" },
+      { code: "SR421SW / 348", type: "SR", price: "10 EUR", models: "Miniature ladies' quartz movements (ETA, Miyota, Ronda)" },
+      { code: "SR512SW / 335", type: "SR", price: "10 EUR", models: "Slim analog quartz watches (Casio, Seiko, Citizen, Swatch)" },
+      { code: "SR516SW / 317", type: "SR", price: "10 EUR", models: "Compact dress watches (Tissot, Certina, Raymond Weil)" },
+      { code: "SR521SW / 379", type: "SR", price: "10 EUR", models: "Small ladies' watches (Casio, Fossil, Skagen, Michael Kors)" },
+      { code: "SR527SW / 319", type: "SR", price: "10 EUR", models: "Classic quartz watches (Seiko, Citizen, Orient, Pulsar)" },
+      { code: "SR616SW / 321", type: "SR", price: "10 EUR", models: "Slim analog watches (Casio, Seiko, Tissot, Swatch)" },
+      { code: "SR621SW / 364", type: "SR", price: "10 EUR", models: "Casio, Seiko, Citizen, Fossil, Skagen, Michael Kors, Tissot" },
+      { code: "SR626SW / 377", type: "SR", price: "10 EUR", models: "Most popular quartz watches: Casio, Seiko, Fossil, Guess, Diesel, Armani" },
+      { code: "SR712SW / 346", type: "SR", price: "10 EUR", models: "Ultra-thin Swiss & Japanese dress watches" },
+      { code: "SR716SW / 315", type: "SR", price: "10 EUR", models: "Slim Swiss quartz movements (Ronda, ETA)" },
+      { code: "SR721SW / 362", type: "SR", price: "10 EUR", models: "Seiko, Citizen, Casio, Tissot, Certina, Festina" },
+      { code: "SR726SW / 397", type: "SR", price: "10 EUR", models: "Seiko, Citizen, Pulsar, Lorus, Orient" },
+      { code: "SR731SW / 329", type: "SR", price: "10 EUR", models: "Swiss quartz watches (Omega, Longines, Rado, Tissot)" },
+      { code: "SR916SW / 373", type: "SR", price: "10 EUR", models: "Slim multi-hand watches (Citizen, Seiko, Tissot, Hugo Boss)" },
+      { code: "SR920SW / 371", type: "SR", price: "10 EUR", models: "Tissot, Certina, Victorinox, Fossil, Tommy Hilfiger, Armani" },
+      { code: "SR927SW / 395", type: "SR", price: "10 EUR", models: "Chronographs & multi-dial watches (Casio Edifice, Seiko, Festina, Fossil)" },
+      { code: "SR936SW / 394", type: "SR", price: "10 EUR", models: "Chronographs: Tissot, Certina, TAG Heuer, Breitling, Diesel, Sector" },
+      { code: "SR1120SW / 391", type: "SR", price: "10 EUR", models: "Digital-analog watches (Casio, Seiko, Citizen, Timex)" },
+      { code: "SR1130SW / 389", type: "SR", price: "10 EUR", models: "Alarm & chronograph watches (Casio, Seiko, Poljot, Orient)" },
+      { code: "SR41SW / 392", type: "SR", price: "10 EUR", models: "Digital & sports watches (Casio, Timex, Seiko, Lorus)" },
+      { code: "SR43SW / 386", type: "SR", price: "10 EUR", models: "Vintage & heavy-duty quartz watches (Seiko, Citizen, Vostok)" },
+      { code: "SR44SW / 303", type: "SR", price: "10 EUR", models: "High-drain quartz & precision instruments (Seiko, Citizen, Omega)" },
+      { code: "CR1025", type: "CR", price: "10 EUR", models: "Ultra-thin digital watches & small sensors" },
+      { code: "CR1216", type: "CR", price: "10 EUR", models: "Casio Baby-G, slim digital watches, car key fobs" },
+      { code: "CR1220", type: "CR", price: "10 EUR", models: "Casio G-Shock / Baby-G, Timex Indiglo, key fobs" },
+      { code: "CR1616", type: "CR", price: "10 EUR", models: "Casio G-Shock, Edifice, Pro Trek, Toyota/Lexus key fobs" },
+      { code: "CR1620", type: "CR", price: "10 EUR", models: "Casio G-Shock, digital watches, Honda/VAG key fobs" },
+      { code: "CR1632", type: "CR", price: "10 EUR", models: "Sports watches, heart rate monitors, BMW/Toyota key fobs" },
+      { code: "CR2016", type: "CR", price: "10 EUR", models: "Casio G-Shock, Classic Digital F-91W/A168, Timex, car remotes" },
+      { code: "CR2025", type: "CR", price: "10 EUR", models: "Casio G-Shock, Pro Trek, Suunto, Polar, car remotes" },
+      { code: "CR2032", type: "CR", price: "10 EUR", models: "Suunto, Garmin, Polar, Casio, Tissot T-Touch, car remotes" },
+      { code: "CR2320", type: "CR", price: "10 EUR", models: "Digital watches, calculators, specialized remotes" },
+      { code: "CR2430", type: "CR", price: "10 EUR", models: "Suunto Core / Vector, Polar, sports computers" },
+      { code: "CR2450", type: "CR", price: "10 EUR", models: "Large-display sports watches, diving computers, sensors" },
+      { code: "LR44 / AG13", type: "LR", price: "10 EUR", models: "Digital watches, LED watches, pocket watches, stopwatches" },
+      { code: "LR41 / AG3", type: "LR", price: "10 EUR", models: "Compact digital watches, novelty watches, thermometers" },
+      { code: "CTL1616 (Solar)", type: "SOLAR", price: null, models: "Casio G-Shock Tough Solar, Pro Trek, Wave Ceptor, Edifice Solar" },
+      { code: "CTL920 (Solar)", type: "SOLAR", price: null, models: "Casio Tough Solar slim & mid-size models, Baby-G Solar" },
+      { code: "MT920 (Eco-Drive)", type: "SOLAR", price: null, models: "Citizen Eco-Drive, Seiko Solar, Casio Solar movements" },
+      { code: "MT621 (Eco-Drive)", type: "SOLAR", price: null, models: "Citizen Eco-Drive slim & ladies' solar calibers, Seiko Solar" }
+    ];
+
+    const phoneBrands = [
+      "Apple iPhone","Apple iPad","Samsung Galaxy","Xiaomi","Redmi","POCO","Huawei","Honor",
+      "OnePlus","Google Pixel","Sony Xperia","Motorola","Nokia","ASUS ROG / Zenfone","Realme",
+      "OPPO","Vivo","Nothing Phone","Lenovo Tab","Microsoft Surface","ZTE","Meizu","Alcatel",
+      "TCL","Blackview","Ulefone","Doogee","CAT Phones","Garmin","Apple Watch","Samsung Galaxy Watch"
+    ];
+
+    const pcBrands = [
+      "Apple MacBook Pro / Air","Apple iMac / Mac mini","ASUS ROG / TUF / ZenBook","Lenovo ThinkPad / Legion / IdeaPad",
+      "HP Pavilion / Envy / Omen / EliteBook","Dell XPS / Latitude / Alienware","Acer Predator / Nitro / Aspire",
+      "MSI Gaming / Stealth / Modern","Microsoft Surface Laptop / Pro","Samsung Galaxy Book","Huawei MateBook",
+      "Razer Blade","Gigabyte AORUS / Aero","Toshiba / Dynabook","Fujitsu Lifebook","Sony VAIO",
+      "Alienware","Custom Gaming PC","Intel NUC / Mini PC","AMD Ryzen Custom PC","HP ProBook / ZBook","Lenovo Yoga"
+    ];
+
+    const i18n = {
+      lv: {
+        heroTitle: "Pulksteņu, telefonu un datoru remonts Rīgā",
+        heroSub: "Izvēlieties ierīces kategoriju zemāk, atrodiet savu zīmolu vai baterijas modeli un uzrakstiet mums WhatsApp.",
+        openNow: "Atvērts līdz 21:00",
+        closedNow: "Pašlaik slēgts",
+        catWatchTitle: "Pulksteņu serviss — 10 EUR",
+        catWatchDesc: "Bateriju un blīvju maiņa 39 zīmoliem un 41 bateriju tipam (SR, CR, LR, Solar).",
+        catPhoneTitle: "Telefoni un planšetdatori",
+        catPhoneDesc: "Ekrānu, stiklu (OCA), bateriju, ligzdu maiņa, BGA lodēšana un datu atjaunošana.",
+        catPcTitle: "Portatīvie un galda datori",
+        catPcDesc: "Plašu remonts, BIOS programmēšana, dzesēšanas tīrīšana, klaviatūras un jauninājumi.",
+        watchBrandsHeading: "Pulksteņu zīmolu katalogs (39 zīmoli)",
+        watchBrandsSub: "Baterijas un blīves maiņa, tīrīšana, posmu regulēšana, tapu un siksniņu remonts — 10 EUR.",
+        searchWatchPh: "Meklēt pulksteņa zīmolu...",
+        batteriesHeading: "Pulksteņu bateriju katalogs (41 tips)",
+        batteriesSub: "Lielākā daļa bateriju ir uz vietas vai pieejamas pēc pasūtījuma — precizējiet pieejamību WhatsApp.",
+        searchBatPh: "Meklēt kodu (piem. 377, CR2032)...",
+        askPrice: "Precizēt cenu",
+        waOrder: "Rakstīt WhatsApp",
+        phoneBrandsHeading: "Apkalpotie telefonu un planšetu zīmoli",
+        phoneBrandsSub: "Izvēlieties savu zīmolu, lai nosūtītu ziņu meistaram WhatsApp.",
+        searchPhonePh: "Meklēt telefona zīmolu...",
+        phoneServicesHeading: "Pilns mobilo ierīču remonta klāsts",
+        pcBrandsHeading: "Apkalpotie portatīvo un galda datoru zīmoli",
+        pcBrandsSub: "Izvēlieties datora zīmolu ātrai diagnostikai un konsultācijai WhatsApp.",
+        searchPcPh: "Meklēt datora zīmolu...",
+        pcServicesHeading: "Pilns datoru un klēpjdatoru remonta klāsts",
+        hoursHeading: "Darba laiks un adrese",
+        btnMaps: "Atvērt Google Maps",
+        btnReview: "⭐ Atstāt atsauksmi Google",
+        days: ["Svētdiena","Pirmdiena","Otrdiena","Trešdiena","Ceturtdiena","Piektdiena","Sestdiena"],
+        phoneServices: [
+          { title: "Displeji, stikli un korpusi", items: ["Oriģinālo OLED / AMOLED / IPS ekrānu maiņa", "Saplīsuša virsējā stikla pārlīmēšana (OCA tehnoloģija)", "Aizmugurējo stiklu (lāzera noņemšana) un korpusu maiņa", "Aizsargstiklu un hidrogēla plēvju uzstādīšana"] },
+          { title: "Barošana, ligzdas un skaņa", items: ["Akumulatoru maiņa (t.sk. ar BMS kontroliera pārnešanu bez kļūdām)", "USB-C, Lightning, Micro-USB uzlādes ligzdu maiņa un lodēšana", "Skaļruņu, mikrofonu, vibrācijas motoru un pogu remonts", "Kameru moduļu un kameras aizsargstiklu maiņa"] },
+          { title: "Sarežģīta mikroshēmu un BGA lodēšana", items: ["Mātesplašu remonts pēc kritieniem un īssavienojumiem", "Barošanas kontrolieru (PMIC, Tristar/Hydra), audio kodeku un Wi-Fi/modema mikroshēmu maiņa", "Face ID, Touch ID un pirkstu nospiedumu sensoru atjaunošana", "FPC savienotāju un celiņu atjaunošana zem mikroskopa"] },
+          { title: "Mitruma seku novēršana un programmatūra", items: ["Ultraskaņas tīrīšana un oksīdu noņemšana pēc appludināšanas", "Datu (foto, kontaktu, failu) glābšana no bojātām ierīcēm", "Programmatūras atjaunošana, pāršūšana, kļūdu novēršana", "Planšetdatoru un viedpulksteņu remonts"] }
+        ],
+        pcServices: [
+          { title: "Dzesēšana, profilakse un korpusa remonts", items: ["Pilna dzesēšanas sistēmas tīrīšana no putekļiem", "Augstas efektivitātes termopastas, šķidrā metāla un termostarpliku maiņa", "Klaviatūru, skārienpaliktņu (touchpad), korpusa daļu un eņģu atjaunošana", "Ventilatoru (kūleru) un barošanas ligzdu maiņa"] },
+          { title: "Ekrāni, matricas un komplektējošie", items: ["Portatīvo datoru matricu (IPS, OLED, 60Hz–240Hz) un šleifu maiņa", "Akumulatoru un barošanas bloku piemeklēšana un maiņa", "Operatīvās atmiņas (RAM) un ātro NVMe SSD disku jauninājumi (upgrade)", "Jaunu stacionāro un spēļu datoru komplektēšana pēc pasūtījuma"] },
+          { title: "Komponentu remonts un BIOS programmēšana", items: ["Mātesplašu un videokaršu remonts komponentu līmenī", "Barošanas ķēžu, MOSFET tranzistoru, PWM kontrolieru un USB/HDMI portu lodēšana", "BIOS / EC mikroshēmu pāršūšana uz programmatora (arī pēc neveiksmīga atjauninājuma)", "Remonts pēc šķidruma izliešanas uz klaviatūras vai plates"] },
+          { title: "Operētājsistēmas, dati un IT atbalsts", items: ["Windows, macOS, Linux uzstādīšana, draiveru un programmu konfigurēšana", "Vīrusu tīrīšana, sistēmas paātrināšana un stabilizācija", "Datu atjaunošana no bojātiem HDD, SSD un zibatmiņām", "Tīkla iekārtu un perifērijas diagnostika"] }
+        ]
+      },
+      en: {
+        heroTitle: "Watch, Phone & Computer Repair in Riga",
+        heroSub: "Select a service category below, find your brand or battery model, and message us directly on WhatsApp.",
+        openNow: "Open until 21:00",
+        closedNow: "Currently closed",
+        catWatchTitle: "Watch Service — 10 EUR",
+        catWatchDesc: "Battery & gasket replacement for 39 brands and 41 battery types (SR, CR, LR, Solar).",
+        catPhoneTitle: "Phones & Tablets",
+        catPhoneDesc: "Screen, OCA glass, battery, charging port replacement, BGA soldering & data recovery.",
+        catPcTitle: "Laptops & Computers",
+        catPcDesc: "Motherboard repair, BIOS flashing, cooling maintenance, keyboards & hardware upgrades.",
+        watchBrandsHeading: "Watch Brands Catalog (39 Brands)",
+        watchBrandsSub: "Battery & gasket replacement, cleaning, link adjustment, pin & strap repair — 10 EUR.",
+        searchWatchPh: "Search watch brand...",
+        batteriesHeading: "Watch Batteries Catalog (41 Types)",
+        batteriesSub: "Most batteries are in stock or available to order — confirm availability via WhatsApp.",
+        searchBatPh: "Search code (e.g. 377, CR2032)...",
+        askPrice: "Ask price",
+        waOrder: "Message WhatsApp",
+        phoneBrandsHeading: "Serviced Phone & Tablet Brands",
+        phoneBrandsSub: "Tap your device brand to start an instant WhatsApp chat with our technician.",
+        searchPhonePh: "Search phone brand...",
+        phoneServicesHeading: "Full Range of Mobile & Tablet Repairs",
+        pcBrandsHeading: "Serviced Laptop & PC Brands",
+        pcBrandsSub: "Tap your computer brand for quick diagnostics and consultation on WhatsApp.",
+        searchPcPh: "Search laptop/PC brand...",
+        pcServicesHeading: "Full Range of Computer & Laptop Repairs",
+        hoursHeading: "Opening Hours & Location",
+        btnMaps: "Open in Google Maps",
+        btnReview: "⭐ Leave a Google Review",
+        days: ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        phoneServices: [
+          { title: "Displays, Glass & Housings", items: ["Original OLED / AMOLED / IPS screen assembly replacement", "Cracked top glass refurbishment (OCA lamination)", "Laser back glass removal and full housing replacement", "Tempered glass and hydrogel screen protector installation"] },
+          { title: "Power, Ports & Audio", items: ["Battery replacement (including BMS controller transfer with no error warnings)", "USB-C, Lightning, Micro-USB charging port replacement & micro-soldering", "Speakers, microphones, vibration motors & side button repairs", "Camera modules and camera lens glass replacement"] },
+          { title: "Micro-Soldering & BGA Board Repair", items: ["Motherboard repair after drops, liquid damage, and short circuits", "PMIC, Tristar/Hydra charging ICs, audio codec & Wi-Fi/baseband IC replacement", "Face ID, Touch ID, and fingerprint sensor restoration", "FPC connector replacement and trace reconstruction under microscope"] },
+          { title: "Liquid Damage & Software", items: ["Ultrasonic board cleaning and corrosion removal", "Data recovery (photos, contacts, files) from dead or damaged phones", "Firmware flashing, OS recovery, and bootloop fixes", "Tablet and smartwatch hardware repairs"] }
+        ],
+        pcServices: [
+          { title: "Cooling Maintenance & Chassis Repair", items: ["Complete internal dust cleaning of cooling systems", "High-performance thermal paste, liquid metal & thermal pad replacement", "Keyboard, touchpad, hinge, and broken laptop chassis restoration", "Cooling fan and DC power jack replacement"] },
+          { title: "Screens, Panels & Upgrades", items: ["Laptop LCD/IPS/OLED/144Hz+ panel and display cable replacement", "Original and high-capacity battery & charger replacement", "RAM expansion and fast NVMe SSD upgrades with OS cloning", "Custom gaming and workstation desktop PC builds"] },
+          { title: "Component-Level Repair & BIOS Flashing", items: ["Laptop motherboard and GPU component-level diagnostics & repair", "Power rail, MOSFET, PWM controller, and USB/HDMI port soldering", "Hardware BIOS / EC chip programming via programmer (including bricked units)", "Liquid spill board restoration and trace repair"] },
+          { title: "OS, Data Recovery & IT Support", items: ["Windows, macOS, and Linux installation, drivers & software setup", "Malware removal, system optimization, and thermal tuning", "Data recovery from failing HDDs, SSDs, and flash drives", "Peripheral and network troubleshooting"] }
+        ]
+      },
+      uk: {
+        heroTitle: "Ремонт годинників, телефонів та комп'ютерів у Ризі",
+        heroSub: "Оберіть категорію пристрою нижче, знайдіть свій бренд або тип батарейки та напишіть нам у WhatsApp.",
+        openNow: "Відчинено до 21:00",
+        closedNow: "Зараз зачинено",
+        catWatchTitle: "Сервіс годинників — 10 EUR",
+        catWatchDesc: "Заміна батарейок та ущільнювачів для 39 брендів і 41 типу батарейок (SR, CR, LR, Solar).",
+        catPhoneTitle: "Телефони та планшети",
+        catPhoneDesc: "Заміна екранів, скла (OCA), АКБ, роз'ємів, BGA-пайка плат та відновлення даних.",
+        catPcTitle: "Ноутбуки та комп'ютери",
+        catPcDesc: "Ремонт плат, прошивка BIOS, чищення охолодження, заміна клавіатур та апгрейд.",
+        watchBrandsHeading: "Каталог брендів годинників (39 брендів)",
+        watchBrandsSub: "Заміна батарейки та ущільнювача, чищення, регулювання ланок, ремонт штифтів і ремінців — 10 EUR.",
+        searchWatchPh: "Пошук бренду годинника...",
+        batteriesHeading: "Каталог годинникових батарейок (41 тип)",
+        batteriesSub: "Більшість батарейок є в наявності або доступні під замовлення — уточнити наявність можна через WhatsApp.",
+        searchBatPh: "Пошук коду (напр. 377, CR2032)...",
+        askPrice: "Уточнити ціну",
+        waOrder: "Написати у WhatsApp",
+        phoneBrandsHeading: "Бренди телефонів та планшетів, які ми ремонтуємо",
+        phoneBrandsSub: "Натисніть на свій бренд, щоб одразу відкрити чат із майстром у WhatsApp.",
+        searchPhonePh: "Пошук бренду телефону...",
+        phoneServicesHeading: "Повний перелік робіт із ремонту телефонів і планшетів",
+        pcBrandsHeading: "Бренди ноутбуків та комп'ютерів, які ми ремонтуємо",
+        pcBrandsSub: "Натисніть на бренд комп'ютера для швидкої консультації у WhatsApp.",
+        searchPcPh: "Пошук бренду ноутбука / ПК...",
+        pcServicesHeading: "Повний перелік робіт із ремонту комп'ютерів і ноутбуків",
+        hoursHeading: "Графік роботи та адреса",
+        btnMaps: "Відкрити в Google Картах",
+        btnReview: "⭐ Залишити відгук у Google",
+        days: ["Неділя","Понеділок","Вівторок","Середа","Четвер","П'ятниця","Субота"],
+        phoneServices: [
+          { title: "Дисплеї, скло та корпуси", items: ["Заміна дисплейних модулів OLED / AMOLED / IPS", "Переклейка розбитого верхнього скла окремо від матриці (технологія OCA)", "Лазерне зняття та заміна заднього скла і корпусів", "Поклейка захисного скла та гідрогелевих плівок"] },
+          { title: "Живлення, роз'єми та звук", items: ["Заміна акумуляторів (у т.ч. із перепайкою контролера BMS без помилок в iOS)", "Заміна та пайка роз'ємів зарядки USB-C, Lightning, Micro-USB", "Ремонт динаміків, мікрофонів, вібромоторів та кнопок", "Заміна модулів камер і захисного скла об'єктива"] },
+          { title: "BGA-пайка та компонентний ремонт плат", items: ["Відновлення материнських плат після падінь та коротких замикань", "Заміна контролерів живлення (PMIC, Tristar/Hydra), аудіокодеків, Wi-Fi та модемів", "Ремонт та відновлення Face ID, Touch ID і сканерів відбитків", "Заміна FPC-конекторів та відновлення доріжок під мікроскопом"] },
+          { title: "Відновлення після води та ПЗ", items: ["Ультразвукова чистка та видалення корозії після потрапляння вологи", "Витягування важливих даних (фото, контакти, файли) із неробочих пристроїв", "Прошивка, відновлення після збоїв оновлення, зняття програмних помилок", "Комплексний ремонт планшетів та смарт-годинників"] }
+        ],
+        pcServices: [
+          { title: "Охолодження, чищення та ремонт корпусу", items: ["Повне чищення системи охолодження від пилу", "Заміна термопасти, рідкого металу та термопрокладок високої теплопровідності", "Заміна клавіатур, тачпадів, відновлення петель та зламаних корпусів ноутбуків", "Заміна вентиляторів (кулерів) та роз'ємів живлення"] },
+          { title: "Екрани, матриці та апгрейд", items: ["Заміна матриць ноутбуків (IPS, OLED, 60Hz–240Hz) та шлейфів дисплея", "Підбір та заміна акумуляторів і блоків живлення", "Збільшення оперативної пам'яті (RAM) та встановлення швидких NVMe SSD із перенесенням системи", "Збірка ігрових та робочих настільних ПК під індивідуальні завдання"] },
+          { title: "Компонентний ремонт плат і прошивка BIOS", items: ["Складний компонентний ремонт материнських плат ноутбуків та відеокарт", "Пайка ланцюгів живлення, MOSFET-транзисторів, ШІМ-контролерів, портів USB / HDMI / Type-C", "Прошивка мікросхем BIOS / мультиконтролерів на програматорі (після невдалого оновлення)", "Відновлення плат після залиття рідиною"] },
+          { title: "Операційні системи, дані та IT-підтримка", items: ["Встановлення та налаштування Windows, macOS, Linux, драйверів і програм", "Видалення вірусів, оптимізація швидкодії та усунення перегріву", "Відновлення даних із пошкоджених HDD, SSD та флеш-накопичувачів", "Діагностика периферії та мережевого обладнання"] }
+        ]
+      }
+    };
+
+    function waLink(msg) {
+      return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+    }
+
+    function selectCategory(cat) {
+      currentCategory = cat;
+      document.getElementById("panel-watch").classList.toggle("hidden", cat !== "watch");
+      document.getElementById("panel-phone").classList.toggle("hidden", cat !== "phone");
+      document.getElementById("panel-pc").classList.toggle("hidden", cat !== "pc");
+
+      const cWatch = document.getElementById("card-watch");
+      const cPhone = document.getElementById("card-phone");
+      const cPc = document.getElementById("card-pc");
+      cWatch.className = "cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer" + (cat === "watch" ? " active-watch" : "");
+      cPhone.className = "cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer" + (cat === "phone" ? " active-phone" : "");
+      cPc.className = "cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-4 cursor-pointer" + (cat === "pc" ? " active-pc" : "");
+    }
+
+    function renderWatchBrands() {
+      const q = document.getElementById("search-watch-brand").value.toLowerCase().trim();
+      const grid = document.getElementById("watch-brands-grid");
+      const filtered = watchBrands.filter(b => b.toLowerCase().includes(q));
+      grid.innerHTML = filtered.map(brand => {
+        const msg = currentLang === "lv"
+          ? `Labdien! Vēlos nomainīt bateriju / veikt apkopi pulkstenim ${brand} (10 EUR).`
+          : currentLang === "uk"
+          ? `Добрий день! Хочу замінити батарейку / зробити обслуговування годинника ${brand} (10 EUR).`
+          : `Hello! I would like to replace the battery / service my ${brand} watch (10 EUR).`;
+        return `
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-bold text-white text-sm">${brand}</div>
+              <div class="text-xs text-amber-400 font-semibold mt-0.5">10 EUR</div>
+            </div>
+            <a href="${waLink(msg)}" target="_blank" rel="noopener"
+               class="bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white border border-emerald-500/40 text-xs font-semibold px-3 py-1.5 rounded-lg transition shrink-0">
+              ${i18n[currentLang].waOrder}
+            </a>
+          </div>`;
+      }).join("");
+    }
+
+    function renderBatteries() {
+      const q = document.getElementById("search-battery").value.toLowerCase().trim();
+      const type = document.getElementById("filter-battery-type").value;
+      const grid = document.getElementById("batteries-grid");
+      const filtered = watchBatteries.filter(b => {
+        const matchType = type === "ALL" || b.type === type;
+        const matchText = b.code.toLowerCase().includes(q) || b.models.toLowerCase().includes(q);
+        return matchType && matchText;
+      });
+      grid.innerHTML = filtered.map(b => {
+        const priceLabel = b.price ? b.price : i18n[currentLang].askPrice;
+        const badgeColor = b.price ? "text-amber-400" : "text-sky-400";
+        const msg = currentLang === "lv"
+          ? `Labdien! Vēlos precizēt pieejamību un cenu pulksteņa baterijai ${b.code}.`
+          : currentLang === "uk"
+          ? `Добрий день! Хочу уточнити наявність та ціну годинникової батарейки ${b.code}.`
+          : `Hello! I would like to check availability and price for watch battery ${b.code}.`;
+        return `
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-white text-sm">${b.code}</span>
+                <span class="text-xs font-bold ${badgeColor}">${priceLabel}</span>
+              </div>
+              <p class="text-xs text-slate-400 mt-1.5">${b.models}</p>
+            </div>
+            <a href="${waLink(msg)}" target="_blank" rel="noopener"
+               class="w-full text-center bg-slate-800 hover:bg-emerald-600 text-slate-200 hover:text-white text-xs font-semibold py-2 rounded-lg border border-slate-700 transition">
+              ${i18n[currentLang].waOrder}
+            </a>
+          </div>`;
+      }).join("");
+    }
+
+    function renderPhoneBrands() {
+      const q = document.getElementById("search-phone-brand").value.toLowerCase().trim();
+      const grid = document.getElementById("phone-brands-grid");
+      const filtered = phoneBrands.filter(b => b.toLowerCase().includes(q));
+      grid.innerHTML = filtered.map(brand => {
+        const msg = currentLang === "lv"
+          ? `Labdien! Man nepieciešams remonts ierīcei ${brand}.`
+          : currentLang === "uk"
+          ? `Добрий день! Мені потрібен ремонт пристрою ${brand}.`
+          : `Hello! I need a repair for my ${brand} device.`;
+        return `
+          <a href="${waLink(msg)}" target="_blank" rel="noopener"
+             class="bg-slate-900/90 hover:bg-sky-950/50 border border-slate-800 hover:border-sky-500/50 rounded-xl p-3.5 flex items-center justify-between gap-2 transition">
+            <span class="font-semibold text-white text-xs sm:text-sm">${brand}</span>
+            <span class="text-sky-400 text-xs font-bold">WhatsApp →</span>
+          </a>`;
+      }).join("");
+    }
+
+    function renderPcBrands() {
+      const q = document.getElementById("search-pc-brand").value.toLowerCase().trim();
+      const grid = document.getElementById("pc-brands-grid");
+      const filtered = pcBrands.filter(b => b.toLowerCase().includes(q));
+      grid.innerHTML = filtered.map(brand => {
+        const msg = currentLang === "lv"
+          ? `Labdien! Man nepieciešams datora / portatīvā datora remonts (${brand}).`
+          : currentLang === "uk"
+          ? `Добрий день! Мені потрібен ремонт комп'ютера / ноутбука (${brand}).`
+          : `Hello! I need a repair for my ${brand} laptop/computer.`;
+        return `
+          <a href="${waLink(msg)}" target="_blank" rel="noopener"
+             class="bg-slate-900/90 hover:bg-emerald-950/50 border border-slate-800 hover:border-emerald-500/50 rounded-xl p-3.5 flex items-center justify-between gap-2 transition">
+            <span class="font-semibold text-white text-xs sm:text-sm">${brand}</span>
+            <span class="text-emerald-400 text-xs font-bold">WhatsApp →</span>
+          </a>`;
+      }).join("");
+    }
+
+    function renderTechServices() {
+      const t = i18n[currentLang];
+      document.getElementById("phone-services-grid").innerHTML = t.phoneServices.map(sec => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
+          <h4 class="font-bold text-sky-400 text-sm sm:text-base">${sec.title}</h4>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-slate-300 list-disc pl-4">
+            ${sec.items.map(item => `<li>${item}</li>`).join("")}
+          </ul>
+        </div>`).join("");
+
+      document.getElementById("pc-services-grid").innerHTML = t.pcServices.map(sec => `
+        <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
+          <h4 class="font-bold text-emerald-400 text-sm sm:text-base">${sec.title}</h4>
+          <ul class="space-y-1.5 text-xs sm:text-sm text-slate-300 list-disc pl-4">
+            ${sec.items.map(item => `<li>${item}</li>`).join("")}
+          </ul>
+        </div>`).join("");
+    }
+
+    function updateScheduleAndStatus() {
+      const t = i18n[currentLang];
+      const nowRiga = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Riga" }));
+      const day = nowRiga.getDay();
+      const hour = nowRiga.getHours();
+      const isWeekend = (day === 0 || day === 6);
+      const openHour = isWeekend ? 13 : 12;
+      const isOpen = hour >= openHour && hour < 21;
+
+      const statusEl = document.getElementById("live-status");
+      statusEl.textContent = isOpen ? `● ${t.openNow}` : `● ${t.closedNow}`;
+      statusEl.className = isOpen ? "font-semibold text-emerald-400" : "font-semibold text-rose-400";
+
+      const order = [1, 2, 3, 4, 5, 6, 0];
+      document.getElementById("schedule-list").innerHTML = order.map(d => {
+        const hrs = (d === 0 || d === 6) ? "13:00 – 21:00" : "12:00 – 21:00";
+        const isToday = d === day;
+        return `
+          <div class="flex justify-between px-3 py-1.5 rounded-lg ${isToday ? "bg-amber-500/15 text-amber-300 font-bold border border-amber-500/30" : "text-slate-400"}">
+            <span>${t.days[d]}</span>
+            <span>${hrs}</span>
+          </div>`;
+      }).join("");
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      ["lv", "en", "uk"].forEach(l => {
+        const btn = document.getElementById(`lang-${l}`);
+        btn.className = l === lang
+          ? "px-2.5 py-1 text-xs font-bold rounded-md bg-amber-500 text-slate-950"
+          : "px-2.5 py-1 text-xs font-semibold rounded-md text-slate-400 hover:text-white";
+      });
+
+      const t = i18n[lang];
+      document.documentElement.lang = lang;
+      document.getElementById("hero-title").textContent = t.heroTitle;
+      document.getElementById("hero-subtitle").textContent = t.heroSub;
+      document.getElementById("cat-watch-title").textContent = t.catWatchTitle;
+      document.getElementById("cat-watch-desc").textContent = t.catWatchDesc;
+      document.getElementById("cat-phone-title").textContent = t.catPhoneTitle;
+      document.getElementById("cat-phone-desc").textContent = t.catPhoneDesc;
+      document.getElementById("cat-pc-title").textContent = t.catPcTitle;
+      document.getElementById("cat-pc-desc").textContent = t.catPcDesc;
+
+      document.getElementById("watch-brands-heading").textContent = t.watchBrandsHeading;
+      document.getElementById("watch-brands-sub").textContent = t.watchBrandsSub;
+      document.getElementById("search-watch-brand").placeholder = t.searchWatchPh;
+
+      document.getElementById("batteries-heading").textContent = t.batteriesHeading;
+      document.getElementById("batteries-sub").textContent = t.batteriesSub;
+      document.getElementById("search-battery").placeholder = t.searchBatPh;
+
+      document.getElementById("phone-brands-heading").textContent = t.phoneBrandsHeading;
+      document.getElementById("phone-brands-sub").textContent = t.phoneBrandsSub;
+      document.getElementById("search-phone-brand").placeholder = t.searchPhonePh;
+      document.getElementById("phone-services-heading").textContent = t.phoneServicesHeading;
+
+      document.getElementById("pc-brands-heading").textContent = t.pcBrandsHeading;
+      document.getElementById("pc-brands-sub").textContent = t.pcBrandsSub;
+      document.getElementById("search-pc-brand").placeholder = t.searchPcPh;
+      document.getElementById("pc-services-heading").textContent = t.pcServicesHeading;
+
+      document.getElementById("hours-heading").textContent = t.hoursHeading;
+      document.getElementById("btn-maps").textContent = t.btnMaps;
+      document.getElementById("btn-review").textContent = t.btnReview;
+
+      const defaultMsg = lang === "lv"
+        ? "Labdien! Vēlos pieteikt ierīces remontu darbnīcā iMobilo (Brīvības iela 45)."
+        : lang === "uk"
+        ? "Добрий день! Хочу звернутися щодо ремонту в майстерні iMobilo (Brīvības iela 45)."
+        : "Hello! I would like to inquire about a repair at iMobilo (Brīvības iela 45).";
+      document.getElementById("header-wa-btn").href = waLink(defaultMsg);
+      document.getElementById("floating-wa").href = waLink(defaultMsg);
+
+      renderWatchBrands();
+      renderBatteries();
+      renderPhoneBrands();
+      renderPcBrands();
+      renderTechServices();
+      updateScheduleAndStatus();
+    }
+
+    setLang("lv");
+  </script>
+</body>
+</html>
