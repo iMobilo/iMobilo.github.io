@@ -3,7 +3,7 @@
 <head>
  <meta charset="UTF-8" />
  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <title>REPAIRS 🛠️ WATCHES ⌚ CAR KEYS 🔑 PHONES 📞 COMPUTERS 🖥️ iMobilo — Rīga, Brīvības iela 45</title>
+ <title>REPAIRS 🛠️ WATCHES ⌚ CAR KEYS 🚗 PHONES 📞 COMPUTERS 🖥️ iMobilo — Rīga, Brīvības iela 45</title>
  <meta name="description" content="Pulksteņu, auto atslēgu pults bateriju maiņa, telefonu, planšetdatoru, datoru un mātesplašu remonts Rīgā, Brīvības ielā 45. 64 pulksteņu zīmoli un modeļi, 41 bateriju tips, 34+ auto markas un 18 auto atslēgu baterijas, 33 telefonu/planšetu zīmoli, 84 datoru zīmoli, 24 mātesplašu ražotāji, BIOS/EC programmēšana." />
  <meta property="og:title" content="REPAIRS WATCHES CAR KEYS PHONES COMPUTERS iMobilo — Rīga" />
  <meta property="og:description" content="Pulksteņu, auto atslēgu, telefonu, planšetu, datoru un mātesplašu remonts Rīgā (Brīvības iela 45). WhatsApp: +371 29 207 192." />
@@ -54,7 +54,7 @@
  class="w-11 h-11 rounded-xl object-cover border border-slate-700 bg-slate-900" />
  <div>
  <div class="font-extrabold text-sm sm:text-base tracking-tight text-white">
- REPAIRS 🛠️ WATCHES ⌚ KEYS 🔑 PHONES 📞 COMPUTERS 🖥️ <span class="text-amber-400">iMobilo</span>
+ REPAIRS 🛠️ WATCHES ⌚ CAR KEYS 🚗 PHONES 📞 COMPUTERS 🖥️ <span class="text-amber-400">iMobilo</span>
  </div>
  <div class="text-xs text-slate-400 flex flex-wrap items-center gap-2">
  <span>Brīvības iela 45, Rīga, LV-1050</span>
@@ -127,7 +127,7 @@
  <!-- 2. Car Keys (Second Icon!) -->
  <button onclick="selectCategory('carkey')" id="card-carkey"
  class="cat-btn glass-card rounded-2xl p-5 text-left flex items-start gap-3.5 cursor-pointer">
- <div class="w-11 h-11 rounded-xl bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-2xl shrink-0">🔑</div>
+ <div class="w-11 h-11 rounded-xl bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-2xl shrink-0">🚗</div>
  <div>
  <h2 id="cat-carkey-title" class="font-bold text-base sm:text-lg text-white leading-snug"></h2>
  <p id="cat-carkey-desc" class="text-xs text-slate-400 mt-1.5 leading-relaxed"></p>
@@ -381,10 +381,12 @@
  <!-- Location, Working Hours & Special / Closed Days -->
  <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
  <div class="glass-card rounded-2xl p-6 space-y-4">
+ <div class="flex flex-wrap items-center justify-between gap-2">
  <h3 id="hours-heading" class="text-xl font-bold text-white"></h3>
+ <div id="special-days-box"></div>
+ </div>
  <p class="text-sm text-slate-300">📍 <strong>Brīvības iela 45, Centra rajons, Rīga, LV-1050</strong></p>
  <div id="schedule-list" class="space-y-1.5 text-sm"></div>
- <div id="special-days-box" class="space-y-2 pt-2"></div>
  <div class="pt-2 flex flex-wrap gap-3">
  <a href="https://maps.google.com/maps?cid=17063052797901337050" target="_blank" rel="noopener"
  id="btn-maps" class="bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl border border-slate-700 transition"></a>
@@ -408,7 +410,7 @@
  </a>
 
  <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
- © 2026 REPAIRS 🛠️ WATCHES ⌚ KEYS 🔑 PHONES 📞 COMPUTERS 🖥️ iMobilo • Brīvības iela 45, Rīga • WhatsApp: +371 29 207 192
+ © 2026 REPAIRS 🛠️ WATCHES ⌚ CAR KEYS 🚗 PHONES 📞 COMPUTERS 🖥️ iMobilo • Brīvības iela 45, Rīga • WhatsApp: +371 29 207 192
  </footer>
 
  <script>
@@ -539,14 +541,16 @@
  // Current snapshot synchronized directly from Google Business Profile
  let gbpScheduleData = {
  timezone: "Europe/Riga",
+ placeId: "ChIJHzEvj83P7kYR2vGkoh0kzOw",
+ mapsCidUrl: "https://maps.google.com/maps?cid=17063052797901337050",
  regularHours: {
- 0: { closed: false, open: "13:00", close: "21:00" },
- 1: { closed: false, open: "12:00", close: "21:00" },
- 2: { closed: false, open: "12:00", close: "21:00" },
- 3: { closed: false, open: "12:00", close: "21:00" },
- 4: { closed: false, open: "12:00", close: "21:00" },
- 5: { closed: false, open: "12:00", close: "21:00" },
- 6: { closed: false, open: "13:00", close: "21:00" }
+ 0: { closed: false, open: "13:00", close: "22:00" },
+ 1: { closed: false, open: "12:00", close: "22:00" },
+ 2: { closed: false, open: "12:00", close: "22:00" },
+ 3: { closed: false, open: "12:00", close: "22:00" },
+ 4: { closed: false, open: "12:00", close: "22:00" },
+ 5: { closed: false, open: "12:00", close: "22:00" },
+ 6: { closed: false, open: "13:00", close: "22:00" }
  },
  specialHours: [
  { date: "2026-11-18", closed: true }
@@ -908,7 +912,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11 (та Windows Server)."
     },
     "emc": "2107",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacPro1,1",
@@ -940,7 +944,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2113",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac4,1",
@@ -972,7 +976,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2104",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac5,1",
@@ -1004,7 +1008,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2105",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "Macmini1,1",
@@ -1036,7 +1040,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2108",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBook1,1",
@@ -1068,7 +1072,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2092",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBook2,1",
@@ -1100,7 +1104,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2121",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "MacBookPro1,1",
@@ -1132,7 +1136,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2071",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro2,1",
@@ -1164,7 +1168,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2124",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro2,2",
@@ -1196,7 +1200,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2124",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac7,1",
@@ -1228,7 +1232,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2133",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1350&q=85"
   },
   {
     "id": "MacBook3,1",
@@ -1260,7 +1264,7 @@
       "en": "Full native Windows installation: Windows 7, Windows 8/8.1, Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1350&q=85"
   },
   {
     "id": "MacBookPro3,1",
@@ -1292,7 +1296,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2137",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Xserve2,1",
@@ -1324,7 +1328,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11 (та Windows Server)."
     },
     "emc": "2186",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "MacPro3,1",
@@ -1356,7 +1360,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2180",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac8,1",
@@ -1388,7 +1392,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2210",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "MacBook4,1",
@@ -1420,7 +1424,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2242",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "MacBook5,1",
@@ -1452,7 +1456,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2254",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1450&q=85"
   },
   {
     "id": "MacBookAir1,1",
@@ -1484,7 +1488,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2142",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookAir2,1",
@@ -1516,7 +1520,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2334",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "MacBookPro4,1",
@@ -1548,7 +1552,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2198",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro5,1",
@@ -1580,7 +1584,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2255",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Xserve3,1",
@@ -1612,7 +1616,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11 (та Windows Server)."
     },
     "emc": "2279",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "MacPro4,1",
@@ -1644,7 +1648,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2314",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac10,1",
@@ -1676,7 +1680,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2308",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1500&q=85"
   },
   {
     "id": "iMac11,1",
@@ -1708,7 +1712,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2309",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1550&q=85"
   },
   {
     "id": "iMac9,1",
@@ -1740,7 +1744,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2267",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1450&q=85"
   },
   {
     "id": "Macmini3,1",
@@ -1772,7 +1776,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2264",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "MacBook5,2",
@@ -1804,7 +1808,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2330",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1500&q=85"
   },
   {
     "id": "MacBook6,1",
@@ -1836,7 +1840,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2350",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1550&q=85"
   },
   {
     "id": "MacBookPro5,2",
@@ -1868,7 +1872,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2325",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro5,3",
@@ -1900,7 +1904,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2325",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro5,5",
@@ -1932,7 +1936,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2326",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacPro5,1",
@@ -1964,7 +1968,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2314",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac11,2",
@@ -1996,7 +2000,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2389",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1600&q=85"
   },
   {
     "id": "iMac11,3",
@@ -2028,7 +2032,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2390",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1650&q=85"
   },
   {
     "id": "Macmini4,1",
@@ -2060,7 +2064,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2364",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1350&q=85"
   },
   {
     "id": "MacBook7,1",
@@ -2092,7 +2096,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2395",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1600&q=85"
   },
   {
     "id": "MacBookAir3,1",
@@ -2124,7 +2128,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2393",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1350&q=85"
   },
   {
     "id": "MacBookAir3,2",
@@ -2156,7 +2160,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2392",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "MacBookPro6,1",
@@ -2188,7 +2192,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2352",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro6,2",
@@ -2220,7 +2224,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2353",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro7,1",
@@ -2252,7 +2256,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2351",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac12,1",
@@ -2284,7 +2288,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2428",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1700&q=85"
   },
   {
     "id": "iMac12,2",
@@ -2316,7 +2320,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2429",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1750&q=85"
   },
   {
     "id": "Macmini5,1",
@@ -2348,7 +2352,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2442",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "Macmini5,2",
@@ -2380,7 +2384,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2442",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1450&q=85"
   },
   {
     "id": "Macmini5,3",
@@ -2412,7 +2416,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2442",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1500&q=85"
   },
   {
     "id": "MacBookAir4,1",
@@ -2444,7 +2448,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2471",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1450&q=85"
   },
   {
     "id": "MacBookAir4,2",
@@ -2476,7 +2480,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2469",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1500&q=85"
   },
   {
     "id": "MacBookPro8,1",
@@ -2508,7 +2512,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2419",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro8,2",
@@ -2540,7 +2544,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2353",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro8,3",
@@ -2572,7 +2576,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2431",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac13,1",
@@ -2604,7 +2608,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2544",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1800&q=85"
   },
   {
     "id": "iMac13,2",
@@ -2636,7 +2640,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2546",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1850&q=85"
   },
   {
     "id": "Macmini6,1",
@@ -2668,7 +2672,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2570",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1550&q=85"
   },
   {
     "id": "Macmini6,2",
@@ -2700,7 +2704,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2570",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1600&q=85"
   },
   {
     "id": "MacBookAir5,1",
@@ -2732,7 +2736,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2558",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookAir5,2",
@@ -2764,7 +2768,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2559",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro10,1",
@@ -2796,7 +2800,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2512",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro10,2",
@@ -2828,7 +2832,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2557",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro9,1",
@@ -2860,7 +2864,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2556",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro9,2",
@@ -2892,7 +2896,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 7, Windows 8/8.1, Windows 10, Windows 11."
     },
     "emc": "2554",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacPro6,1",
@@ -2924,7 +2928,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2630",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1280&q=85"
   },
   {
     "id": "iMac14,1",
@@ -2956,7 +2960,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2638",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1900&q=85"
   },
   {
     "id": "iMac14,2",
@@ -2988,7 +2992,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2639",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1950&q=85"
   },
   {
     "id": "MacBookAir6,1",
@@ -3020,7 +3024,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2631",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1550&q=85"
   },
   {
     "id": "MacBookAir6,2",
@@ -3052,7 +3056,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2632",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1600&q=85"
   },
   {
     "id": "MacBookPro11,1",
@@ -3084,7 +3088,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2678",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro11,2",
@@ -3116,7 +3120,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2672",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro11,3",
@@ -3148,7 +3152,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2745",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac14,4",
@@ -3180,7 +3184,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2805",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=2000&q=85"
   },
   {
     "id": "iMac15,1",
@@ -3212,7 +3216,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2806",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=80"
   },
   {
     "id": "Macmini7,1",
@@ -3244,7 +3248,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2840",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1650&q=85"
   },
   {
     "id": "iMac16,1",
@@ -3276,7 +3280,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2889",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1280&q=80"
   },
   {
     "id": "iMac16,2",
@@ -3308,7 +3312,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2833",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1350&q=80"
   },
   {
     "id": "iMac17,1",
@@ -3340,7 +3344,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2834",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1400&q=80"
   },
   {
     "id": "MacBook8,1",
@@ -3372,7 +3376,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2746",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1650&q=85"
   },
   {
     "id": "MacBookAir7,1",
@@ -3404,7 +3408,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2924",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1650&q=85"
   },
   {
     "id": "MacBookAir7,2",
@@ -3436,7 +3440,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3178",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1700&q=85"
   },
   {
     "id": "MacBookPro11,4",
@@ -3468,7 +3472,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2909",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro11,5",
@@ -3500,7 +3504,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2910",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro12,1",
@@ -3532,7 +3536,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2875",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBook9,1",
@@ -3564,7 +3568,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2991",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1700&q=85"
   },
   {
     "id": "MacBookPro13,1",
@@ -3596,7 +3600,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "2985",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro13,2",
@@ -3628,7 +3632,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3078",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro13,2_tb",
@@ -3660,7 +3664,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro13,3",
@@ -3692,7 +3696,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3078",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac18,1",
@@ -3724,7 +3728,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3068",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1450&q=80"
   },
   {
     "id": "iMac18,2",
@@ -3756,7 +3760,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3069",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1500&q=80"
   },
   {
     "id": "iMac18,3",
@@ -3788,7 +3792,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3070",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1550&q=80"
   },
   {
     "id": "iMacPro1,1",
@@ -3820,7 +3824,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1800&q=80"
   },
   {
     "id": "MacBook10,1",
@@ -3852,7 +3856,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3099",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1750&q=85"
   },
   {
     "id": "MacBookPro14,1",
@@ -3884,7 +3888,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3163",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro14,2",
@@ -3916,7 +3920,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3164",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro14,2_tb",
@@ -3948,7 +3952,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro14,3",
@@ -3980,7 +3984,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3162",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Macmini8,1",
@@ -4012,7 +4016,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1700&q=85"
   },
   {
     "id": "MacBookAir8,1",
@@ -4044,7 +4048,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1750&q=85"
   },
   {
     "id": "MacBookPro15,1",
@@ -4076,7 +4080,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3214",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro15,2",
@@ -4108,7 +4112,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3211",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacPro7,1",
@@ -4140,7 +4144,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3203",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1400&q=85"
   },
   {
     "id": "iMac19,1",
@@ -4172,7 +4176,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1600&q=80"
   },
   {
     "id": "iMac19,2",
@@ -4204,7 +4208,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1650&q=80"
   },
   {
     "id": "MacBookAir8,2",
@@ -4236,7 +4240,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1800&q=85"
   },
   {
     "id": "MacBookPro15,4",
@@ -4268,7 +4272,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3301",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro16,1",
@@ -4300,7 +4304,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3347",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac20,1",
@@ -4332,7 +4336,7 @@
       "en": "Full native Windows installation: Windows 10, Windows 11.",
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1700&q=80"
   },
   {
     "id": "Macmini9,1",
@@ -4364,7 +4368,7 @@
       "uk": ""
     },
     "emc": "3569",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1750&q=85"
   },
   {
     "id": "MacBookAir10,1",
@@ -4396,7 +4400,7 @@
       "uk": ""
     },
     "emc": "3598",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1900&q=85"
   },
   {
     "id": "MacBookAir9,1",
@@ -4428,7 +4432,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3302",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1850&q=85"
   },
   {
     "id": "MacBookPro16,2",
@@ -4460,7 +4464,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3456",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro16,3",
@@ -4492,7 +4496,7 @@
       "uk": "Повноцінне пряме встановлення Windows: Windows 10, Windows 11."
     },
     "emc": "3363",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro17,1",
@@ -4524,7 +4528,7 @@
       "uk": ""
     },
     "emc": "3578",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac21,1",
@@ -4556,7 +4560,7 @@
       "uk": ""
     },
     "emc": "3663",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1750&q=80"
   },
   {
     "id": "MacBookPro18,1",
@@ -4588,7 +4592,7 @@
       "uk": ""
     },
     "emc": "3683",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro18,2",
@@ -4620,7 +4624,7 @@
       "uk": ""
     },
     "emc": "3683",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro18,3",
@@ -4652,7 +4656,7 @@
       "uk": ""
     },
     "emc": "3655",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "MacBookPro18,4",
@@ -4684,7 +4688,7 @@
       "uk": ""
     },
     "emc": "3655",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac13,1",
@@ -4716,7 +4720,7 @@
       "uk": ""
     },
     "emc": "3988",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac13,2",
@@ -4748,7 +4752,7 @@
       "uk": ""
     },
     "emc": "3988",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,2",
@@ -4780,7 +4784,7 @@
       "uk": ""
     },
     "emc": "4074",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1950&q=85"
   },
   {
     "id": "Mac14,7",
@@ -4812,7 +4816,7 @@
       "uk": ""
     },
     "emc": "8167",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,13",
@@ -4844,7 +4848,7 @@
       "uk": ""
     },
     "emc": "8292",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,14",
@@ -4876,7 +4880,7 @@
       "uk": ""
     },
     "emc": "8292",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,8",
@@ -4908,7 +4912,7 @@
       "uk": ""
     },
     "emc": "8163",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,8_rack",
@@ -4940,7 +4944,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,4",
@@ -4972,7 +4976,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "iMac24,1",
@@ -5004,7 +5008,7 @@
       "uk": ""
     },
     "emc": "8207",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,12",
@@ -5036,7 +5040,7 @@
       "uk": ""
     },
     "emc": "8180",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,3",
@@ -5068,7 +5072,7 @@
       "uk": ""
     },
     "emc": "8003",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,15",
@@ -5100,7 +5104,7 @@
       "uk": ""
     },
     "emc": "8301",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,5",
@@ -5132,7 +5136,7 @@
       "uk": ""
     },
     "emc": "8278",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,6",
@@ -5164,7 +5168,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac14,9",
@@ -5196,7 +5200,7 @@
       "uk": ""
     },
     "emc": "8304",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,3",
@@ -5228,7 +5232,7 @@
       "uk": ""
     },
     "emc": "8399",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,6",
@@ -5260,7 +5264,7 @@
       "uk": ""
     },
     "emc": "8400",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,7",
@@ -5292,7 +5296,7 @@
       "uk": ""
     },
     "emc": "8401",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,2_imac_m4_2p",
@@ -5324,7 +5328,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,3_imac_m4_4p",
@@ -5356,7 +5360,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,10",
@@ -5388,7 +5392,7 @@
       "uk": ""
     },
     "emc": "8739",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,11_mini_m4pro",
@@ -5420,7 +5424,7 @@
       "uk": ""
     },
     "emc": "8852",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,12",
@@ -5452,7 +5456,7 @@
       "uk": ""
     },
     "emc": "8611",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,13",
@@ -5484,7 +5488,7 @@
       "uk": ""
     },
     "emc": "8612",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,1",
@@ -5516,7 +5520,7 @@
       "uk": ""
     },
     "emc": "8678",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,5",
@@ -5548,7 +5552,7 @@
       "uk": ""
     },
     "emc": "8679",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,6",
@@ -5580,7 +5584,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,7",
@@ -5612,7 +5616,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,8",
@@ -5644,7 +5648,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,9",
@@ -5676,7 +5680,7 @@
       "uk": ""
     },
     "emc": "8549",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac15,14",
@@ -5708,7 +5712,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,11",
@@ -5740,7 +5744,7 @@
       "uk": ""
     },
     "emc": "8781",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,12",
@@ -5772,7 +5776,7 @@
       "uk": ""
     },
     "emc": "8782",
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac16,12_air15_m4",
@@ -5804,7 +5808,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,2",
@@ -5836,7 +5840,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,14",
@@ -5868,7 +5872,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,15",
@@ -5900,7 +5904,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac18,2_imac_m6_2p",
@@ -5932,7 +5936,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac18,2_imac_m6_4p",
@@ -5964,223 +5968,287 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,16",
     "line": "Mac mini",
     "aNum": "A3535",
     "emc": "9034",
-    "name": "Mac mini (M5 Pro, 2026) • EMC 9034",
+    "name": "Mac mini (M5 Pro, 2026) — A3535 • EMC 9034",
     "year": "2026",
-    "gpu": "Apple M5 Pro 16 / 20-Core GPU",
+    "gpu": "Apple M5 Pro 16-Core or 20-Core GPU (16-Core Neural Engine)",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "Mac mini (M5 Pro, 2026) • EMC 9034 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "Mac mini (M5 Pro, 2026) • EMC 9034 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "Mac mini (M5 Pro, 2026) • EMC 9034 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 9034. EveryMac 2026: Mac mini M5 Pro (A3535, Mac17,16). Apgreids: ārējie Thunderbolt 5/NVMe diski, macOS; APK: dzesēšanas kanālu tīrīšana, barošanas pārbaude; REM: Thunderbolt 5/HDMI/Ethernet portu, barošanas bloka un plates remonts.",
+      "en": "EMC 9034. EveryMac 2026: Mac mini M5 Pro (A3535, Mac17,16). Upgrades: external Thunderbolt 5/NVMe storage, macOS; MAINT: cooling/airway cleaning, PSU check; REPAIR: Thunderbolt 5/HDMI/Ethernet ports, internal PSU & board repair.",
+      "uk": "EMC 9034. EveryMac 2026: Mac mini M5 Pro (A3535, Mac17,16). Апгрейд: зовнішні Thunderbolt 5/NVMe накопичувачі, macOS; ТО: чищення каналів охолодження, перевірка БЖ; РЕМОНТ: портів Thunderbolt 5/HDMI/Ethernet, БЖ та плати."
     },
-    "cpu": "Apple M5 Pro 15 / 18-Core SoC",
-    "ram": "24 / 48 / 64 GB Unified Memory",
-    "storage": "1 TB – 8 TB onboard SSD",
-    "display": "Supports up to 3 displays up to 6K / 8K",
-    "ports": "Thunderbolt 5, USB-C, HDMI 2.1, GbE (opt 10Gb), Wi-Fi 7",
-    "battery": "155 W internal PSU • ~0.73 kg",
+    "cpu": "Apple M5 Pro 15-Core or 18-Core SoC (~4.6 GHz)",
+    "ram": "24 / 48 / 64 GB Unified Memory (onboard)",
+    "storage": "512 GB – 8 TB onboard SSD",
+    "display": "Supports up to 2 displays (up to 8K @ 60 Hz / 5K @ 120 Hz / 4K @ 240 Hz)",
+    "ports": "Thunderbolt 5 (USB-C), HDMI 2.1, 2.5Gb Ethernet (opt 10Gb), 3.5 mm audio, Wi-Fi 7, BT 6",
+    "battery": "155 W internal PSU • 12.7 × 12.7 × 5.0 cm",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac18,5",
     "line": "Mac mini",
     "aNum": "A3534",
-    "emc": "9032",
-    "name": "Mac mini (M6, 2026) • EMC 9032",
+    "emc": "9032*",
+    "name": "Mac mini (M6, 2026) — A3534 • EMC 9032",
     "year": "2026",
-    "gpu": "Apple M6 12-Core GPU",
+    "gpu": "Apple M6 Integrated GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "Mac mini (M6, 2026) • EMC 9032 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "Mac mini (M6, 2026) • EMC 9032 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "Mac mini (M6, 2026) • EMC 9032 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 9032. EveryMac 2026: Mac mini M6 (A3534, Mac18,5). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana; REM: Thunderbolt/HDMI/Ethernet portu, barošanas bloka un plates remonts.",
+      "en": "EMC 9032. EveryMac 2026: Mac mini M6 (A3534, Mac18,5). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: cooling/chassis cleaning; REPAIR: Thunderbolt/HDMI/Ethernet ports, internal PSU & board repair.",
+      "uk": "EMC 9032. EveryMac 2026: Mac mini M6 (A3534, Mac18,5). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу; РЕМОНТ: портів Thunderbolt/HDMI/Ethernet, БЖ та плати."
     },
-    "cpu": "Apple M6 12-Core SoC",
-    "ram": "16 / 24 / 32 GB Unified Memory",
-    "storage": "512 GB – 2 TB onboard SSD",
-    "display": "Supports up to 3 displays up to 6K",
-    "ports": "Thunderbolt 5 / USB 4, USB-C, HDMI 2.1, GbE, Wi-Fi 7",
-    "battery": "155 W internal PSU • ~0.67 kg",
+    "cpu": "Apple M6 SoC (~4.7–4.8 GHz)",
+    "ram": "16 / 24 / 32 GB Unified Memory (onboard)",
+    "storage": "256 GB – 2 TB onboard SSD",
+    "display": "Supports multi-display output up to 6K / 4K",
+    "ports": "Thunderbolt (USB-C), HDMI, Gigabit/2.5Gb Ethernet, 3.5 mm audio, Wi-Fi 7, BT 6",
+    "battery": "Internal PSU • 12.7 × 12.7 × 5.0 cm",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/IMac.png/960px-IMac.png"
+    "photo": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,5",
     "line": "MacBook",
     "aNum": "A3404",
-    "emc": "8984",
-    "name": "MacBook Neo (13-inch, A18 Pro, 2026) • EMC 8984",
+    "emc": "8984*",
+    "name": "MacBook Neo (13-inch, A18 Pro, 2026) — A3404 • EMC 8984",
     "year": "2026",
-    "gpu": "Apple A18 Pro 5-Core GPU",
+    "gpu": "Apple A18 Pro 5-Core GPU (16-Core Neural Engine)",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Neo (13-inch, A18 Pro, 2026) • EMC 8984 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Neo (13-inch, A18 Pro, 2026) • EMC 8984 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Neo (13-inch, A18 Pro, 2026) • EMC 8984 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 8984. EveryMac 2026: MacBook Neo (A18 Pro, A3404, Mac17,5). Apgreids: ārējie USB-C/NVMe diski, macOS uzstādīšana/atjaunošana; APK: korpusa/portu apkope, akumulatora diagnostika; REM: displeja, akumulatora, USB-C portu un plates remonts.",
+      "en": "EMC 8984. EveryMac 2026: MacBook Neo (A18 Pro, A3404, Mac17,5). Upgrades: external USB-C/NVMe storage, macOS install/restore; MAINT: chassis/port care, battery health check; REPAIR: display, battery, USB-C ports & board repair.",
+      "uk": "EMC 8984. EveryMac 2026: MacBook Neo (A18 Pro, A3404, Mac17,5). Апгрейд: зовнішні USB-C/NVMe накопичувачі, встановлення/відновлення macOS; ТО: догляд за корпусом/портами, діагностика АКБ; РЕМОНТ: дисплея, батареї, портів USB-C та плати."
     },
-    "cpu": "Apple A18 Pro 6-Core SoC",
-    "ram": "8 / 16 GB Unified Memory",
+    "cpu": "Apple A18 Pro 6-Core SoC (2 performance + 4 efficiency cores, ~4.0 GHz, 60 GB/s)",
+    "ram": "8 GB Unified Memory (onboard)",
     "storage": "256 / 512 GB onboard SSD",
-    "display": "13.0\" Liquid Retina 2408×1506",
-    "ports": "2× USB-C, 3.5 mm audio, Wi-Fi 6E, BT 5.3",
-    "battery": "36.5 Wh Li-Poly • 1.23 kg",
+    "display": "13.0\" LED-backlit IPS, 2408×1506 (219 ppi, 500 nits, sRGB)",
+    "ports": "2× USB-C (1× USB 3 up to 10 Gb/s + DisplayPort 1.4, 1× USB 2 up to 480 Mb/s), 3.5 mm headphone jack, Wi-Fi 6E, BT 6",
+    "battery": "Integrated Li-Poly (11–16 hrs) • 1.23 kg (29.75 × 20.64 × 1.27 cm)",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,3",
     "line": "MacBook Air",
     "aNum": "A3449",
-    "emc": "8877",
-    "name": "MacBook Air (13.6-inch, M5, 2026) • EMC 8877",
+    "emc": "8877*",
+    "name": "MacBook Air (13-inch, M5, 2026) — A3449 • EMC 8877",
     "year": "2026",
     "gpu": "Apple M5 8-Core or 10-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Air (13.6-inch, M5, 2026) • EMC 8877 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Air (13.6-inch, M5, 2026) • EMC 8877 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Air (13.6-inch, M5, 2026) • EMC 8877 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 8877. EveryMac 2026: MacBook Air 13\" M5 (A3449, Mac17,3). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: korpusa/portu tīrīšana, akumulatora veselības pārbaude; REM: ekrāna, akumulatora, MagSafe 3/USB-C portu un plates remonts.",
+      "en": "EMC 8877. EveryMac 2026: MacBook Air 13\" M5 (A3449, Mac17,3). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: chassis/port cleaning, battery health check; REPAIR: display, battery, MagSafe 3/USB-C ports & board repair.",
+      "uk": "EMC 8877. EveryMac 2026: MacBook Air 13\" M5 (A3449, Mac17,3). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення корпусу/портів, перевірка АКБ; РЕМОНТ: екрана, батареї, портів MagSafe 3/USB-C та плати."
     },
-    "cpu": "Apple M5 10-Core SoC",
-    "ram": "16 / 24 / 32 GB Unified Memory",
-    "storage": "512 GB – 4 TB onboard SSD",
-    "display": "13.6\" Liquid Retina 2560×1664",
-    "ports": "MagSafe 3, 2× Thunderbolt 4, 3.5 mm, Wi-Fi 7, BT 6",
-    "battery": "53.8 Wh Li-Poly • 1.24 kg",
+    "cpu": "Apple M5 10-Core SoC (~4.4 GHz)",
+    "ram": "16 / 24 GB Unified Memory (onboard)",
+    "storage": "512 GB / 1 TB onboard SSD",
+    "display": "13.6\" Liquid Retina IPS P3 True Tone",
+    "ports": "MagSafe 3, Thunderbolt / USB 4 (USB-C), 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~1.24 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,4",
     "line": "MacBook Air",
-    "aNum": "A3448",
-    "emc": "8878",
-    "name": "MacBook Air (15.3-inch, M5, 2026) • EMC 8878",
+    "aNum": "A3450",
+    "emc": "8878*",
+    "name": "MacBook Air (15-inch, M5, 2026) — A3450 • EMC 8878",
     "year": "2026",
     "gpu": "Apple M5 10-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Air (15.3-inch, M5, 2026) • EMC 8878 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Air (15.3-inch, M5, 2026) • EMC 8878 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Air (15.3-inch, M5, 2026) • EMC 8878 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 8878. EveryMac 2026: MacBook Air 15\" M5 (A3450, Mac17,4). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: korpusa/portu tīrīšana, akumulatora veselības pārbaude; REM: ekrāna, akumulatora, MagSafe 3/USB-C portu un plates remonts.",
+      "en": "EMC 8878. EveryMac 2026: MacBook Air 15\" M5 (A3450, Mac17,4). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: chassis/port cleaning, battery health check; REPAIR: display, battery, MagSafe 3/USB-C ports & board repair.",
+      "uk": "EMC 8878. EveryMac 2026: MacBook Air 15\" M5 (A3450, Mac17,4). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення корпусу/портів, перевірка АКБ; РЕМОНТ: екрана, батареї, портів MagSafe 3/USB-C та плати."
     },
-    "cpu": "Apple M5 10-Core SoC",
-    "ram": "16 / 24 / 32 GB Unified Memory",
-    "storage": "512 GB – 4 TB onboard SSD",
-    "display": "15.3\" Liquid Retina 2880×1864",
-    "ports": "MagSafe 3, 2× Thunderbolt 4, 3.5 mm, Wi-Fi 7, BT 6",
-    "battery": "66.5 Wh Li-Poly • 1.51 kg",
+    "cpu": "Apple M5 10-Core SoC (~4.4 GHz)",
+    "ram": "16 / 24 GB Unified Memory (onboard)",
+    "storage": "512 GB / 1 TB onboard SSD",
+    "display": "15.3\" Liquid Retina IPS P3 True Tone",
+    "ports": "MagSafe 3, Thunderbolt / USB 4 (USB-C), 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~1.51 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Macbook_Air.jpeg/1280px-Macbook_Air.jpeg"
+    "photo": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,10",
     "line": "MacBook Pro",
     "aNum": "A3376",
-    "emc": "9069",
-    "name": "MacBook Pro (16-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9069",
+    "emc": "9069*",
+    "name": "MacBook Pro (16-inch OLED, M5 Max, Oct/Nov 2026) — A3376 • EMC 9069",
     "year": "2026",
-    "gpu": "Apple M5 Max GPU",
+    "gpu": "Apple M5 Max 32-Core or 40-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Pro (16-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9069 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (16-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9069 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (16-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9069 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 9069. EveryMac 2026: MacBook Pro 16\" OLED M5 Max (A3376, Mac17,10). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: OLED/XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 9069. EveryMac 2026: MacBook Pro 16\" OLED M5 Max (A3376, Mac17,10). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: OLED/XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 9069. EveryMac 2026: MacBook Pro 16\" OLED M5 Max (A3376, Mac17,10). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: OLED/XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
     },
-    "cpu": "Apple M5 Max 18-Core SoC",
-    "ram": "36 / 48 / 64 / 128 GB Unified Memory",
-    "storage": "1 TB – 8 TB onboard SSD",
-    "display": "16\" PROLED XDR Tandem OLED",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "Integrated Li-Poly • ~2.14 kg",
+    "cpu": "Apple M5 Max 18-Core SoC (~4.6 GHz)",
+    "ram": "36 / 48 GB Unified Memory (onboard)",
+    "storage": "2 TB onboard SSD",
+    "display": "16.2\" OLED / XDR display, 3456×2234",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~2.16 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,11",
     "line": "MacBook Pro",
     "aNum": "A3375",
-    "emc": "9067",
-    "name": "MacBook Pro (14-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9067",
+    "emc": "9067*",
+    "name": "MacBook Pro (14-inch OLED, M5 Max, Oct/Nov 2026) — A3375 • EMC 9067",
     "year": "2026",
-    "gpu": "Apple M5 Max GPU",
+    "gpu": "Apple M5 Max 32-Core or 40-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Pro (14-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9067 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (14-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9067 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (14-inch PROLED XDR, M5 Max, Nov 2026) • EMC 9067 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 9067. EveryMac 2026: MacBook Pro 14\" OLED M5 Max (A3375, Mac17,11). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: OLED/XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 9067. EveryMac 2026: MacBook Pro 14\" OLED M5 Max (A3375, Mac17,11). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: OLED/XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 9067. EveryMac 2026: MacBook Pro 14\" OLED M5 Max (A3375, Mac17,11). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: OLED/XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
     },
-    "cpu": "Apple M5 Max 18-Core SoC",
-    "ram": "36 / 48 / 64 / 128 GB Unified Memory",
-    "storage": "1 TB – 8 TB onboard SSD",
-    "display": "14\" PROLED XDR Tandem OLED",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
+    "cpu": "Apple M5 Max 18-Core SoC (~4.6 GHz)",
+    "ram": "36 / 48 GB Unified Memory (onboard)",
+    "storage": "2 TB onboard SSD",
+    "display": "14.2\" OLED / XDR display, 3024×1964",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~1.62 kg",
+    "winCompat": "no_native_bootcamp",
+    "windows": {
+      "lv": "",
+      "en": "",
+      "uk": ""
+    },
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "Mac17,12",
+    "line": "MacBook Pro",
+    "aNum": "A3469",
+    "emc": "9070*",
+    "name": "MacBook Pro (16-inch OLED, M5 Pro, Oct/Nov 2026) — A3469 • EMC 9070",
+    "year": "2026",
+    "gpu": "Apple M5 Pro 20-Core GPU",
+    "maxOs": {
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
+    },
+    "notes": {
+      "lv": "EMC 9070. EveryMac 2026: MacBook Pro 16\" OLED M5 Pro (A3469, Mac17,12). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: OLED/XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 9070. EveryMac 2026: MacBook Pro 16\" OLED M5 Pro (A3469, Mac17,12). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: OLED/XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 9070. EveryMac 2026: MacBook Pro 16\" OLED M5 Pro (A3469, Mac17,12). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: OLED/XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
+    },
+    "cpu": "Apple M5 Pro 18-Core SoC (~4.6 GHz)",
+    "ram": "24 / 48 GB Unified Memory (onboard)",
+    "storage": "1 TB / 2 TB onboard SSD",
+    "display": "16.2\" OLED / XDR display, 3456×2234",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~2.15 kg",
+    "winCompat": "no_native_bootcamp",
+    "windows": {
+      "lv": "",
+      "en": "",
+      "uk": ""
+    },
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "Mac17,13",
+    "line": "MacBook Pro",
+    "aNum": "A3468",
+    "emc": "9068*",
+    "name": "MacBook Pro (14-inch OLED, M5 Pro, Oct/Nov 2026) — A3468 • EMC 9068",
+    "year": "2026",
+    "gpu": "Apple M5 Pro 16-Core or 20-Core GPU",
+    "maxOs": {
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
+    },
+    "notes": {
+      "lv": "EMC 9068. EveryMac 2026: MacBook Pro 14\" OLED M5 Pro (A3468, Mac17,13). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: OLED/XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 9068. EveryMac 2026: MacBook Pro 14\" OLED M5 Pro (A3468, Mac17,13). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: OLED/XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 9068. EveryMac 2026: MacBook Pro 14\" OLED M5 Pro (A3468, Mac17,13). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: OLED/XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
+    },
+    "cpu": "Apple M5 Pro 15-Core or 18-Core SoC (~4.6 GHz)",
+    "ram": "24 / 48 GB Unified Memory (onboard)",
+    "storage": "1 TB / 2 TB onboard SSD",
+    "display": "14.2\" OLED / XDR display, 3024×1964",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
     "battery": "Integrated Li-Poly • ~1.60 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
@@ -6188,71 +6256,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
-  },
-  {
-    "id": "Mac17,12",
-    "line": "MacBook Pro",
-    "aNum": "A3469",
-    "emc": "9070",
-    "name": "MacBook Pro (16-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9070",
-    "year": "2026",
-    "gpu": "Apple M5 Pro GPU",
-    "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
-    },
-    "notes": {
-      "lv": "MacBook Pro (16-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9070 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (16-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9070 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (16-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9070 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
-    },
-    "cpu": "Apple M5 Pro 18-Core SoC",
-    "ram": "24 / 48 / 64 GB Unified Memory",
-    "storage": "1 TB – 4 TB onboard SSD",
-    "display": "16\" PROLED XDR Tandem OLED",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "Integrated Li-Poly • ~2.12 kg",
-    "winCompat": "no_native_bootcamp",
-    "windows": {
-      "lv": "",
-      "en": "",
-      "uk": ""
-    },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
-  },
-  {
-    "id": "Mac17,13",
-    "line": "MacBook Pro",
-    "aNum": "A3468",
-    "emc": "9068",
-    "name": "MacBook Pro (14-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9068",
-    "year": "2026",
-    "gpu": "Apple M5 Pro GPU",
-    "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
-    },
-    "notes": {
-      "lv": "MacBook Pro (14-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9068 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (14-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9068 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (14-inch PROLED XDR, M5 Pro, Nov 2026) • EMC 9068 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
-    },
-    "cpu": "Apple M5 Pro 15 / 18-Core SoC",
-    "ram": "24 / 48 / 64 GB Unified Memory",
-    "storage": "1 TB – 4 TB onboard SSD",
-    "display": "14\" PROLED XDR Tandem OLED",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "Integrated Li-Poly • ~1.58 kg",
-    "winCompat": "no_native_bootcamp",
-    "windows": {
-      "lv": "",
-      "en": "",
-      "uk": ""
-    },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,6",
@@ -6284,7 +6288,7 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,7",
@@ -6316,103 +6320,199 @@
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,8",
     "line": "MacBook Pro",
     "aNum": "A3428",
-    "emc": "8936",
-    "name": "MacBook Pro (16.2-inch, M5 Pro, Mar 2026) • EMC 8936",
+    "emc": "8936*",
+    "name": "MacBook Pro (16-inch, M5 Pro, Mar 2026) — A3428 • EMC 8936",
     "year": "2026",
     "gpu": "Apple M5 Pro 20-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Pro (16.2-inch, M5 Pro, Mar 2026) • EMC 8936 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (16.2-inch, M5 Pro, Mar 2026) • EMC 8936 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (16.2-inch, M5 Pro, Mar 2026) • EMC 8936 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 8936. EveryMac 2026: MacBook Pro 16\" M5 Pro (A3428, Mac17,8). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 8936. EveryMac 2026: MacBook Pro 16\" M5 Pro (A3428, Mac17,8). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 8936. EveryMac 2026: MacBook Pro 16\" M5 Pro (A3428, Mac17,8). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
     },
-    "cpu": "Apple M5 Pro 18-Core SoC",
-    "ram": "24 / 48 / 64 GB Unified Memory",
-    "storage": "1 TB – 4 TB onboard SSD",
-    "display": "16.2\" Liquid Retina XDR 3456×2234",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "100 Wh Li-Poly • 2.14 kg",
+    "cpu": "Apple M5 Pro 18-Core SoC (~4.6 GHz)",
+    "ram": "24 / 48 GB Unified Memory (onboard)",
+    "storage": "1 TB / 2 TB onboard SSD",
+    "display": "16.2\" Liquid Retina XDR ProMotion 120 Hz, 3456×2234",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~2.15 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac17,9",
     "line": "MacBook Pro",
     "aNum": "A3426",
-    "emc": "8934",
-    "name": "MacBook Pro (14.2-inch, M5 Pro, Mar 2026) • EMC 8934",
+    "emc": "8934*",
+    "name": "MacBook Pro (14-inch, M5 Pro, Mar 2026) — A3426 • EMC 8934",
     "year": "2026",
-    "gpu": "Apple M5 Pro 16 / 20-Core GPU",
+    "gpu": "Apple M5 Pro 16-Core or 20-Core GPU",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Pro (14.2-inch, M5 Pro, Mar 2026) • EMC 8934 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (14.2-inch, M5 Pro, Mar 2026) • EMC 8934 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (14.2-inch, M5 Pro, Mar 2026) • EMC 8934 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 8934. EveryMac 2026: MacBook Pro 14\" M5 Pro (A3426, Mac17,9). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: XDR displeja, akumulatora, MagSafe 3/Thunderbolt/HDMI/SD portu un plates remonts.",
+      "en": "EMC 8934. EveryMac 2026: MacBook Pro 14\" M5 Pro (A3426, Mac17,9). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: XDR display, battery, MagSafe 3/Thunderbolt/HDMI/SD ports & board repair.",
+      "uk": "EMC 8934. EveryMac 2026: MacBook Pro 14\" M5 Pro (A3426, Mac17,9). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt/HDMI/SD та плати."
     },
-    "cpu": "Apple M5 Pro 15 / 18-Core SoC",
-    "ram": "24 / 48 / 64 GB Unified Memory",
-    "storage": "1 TB – 4 TB onboard SSD",
-    "display": "14.2\" Liquid Retina XDR 3024×1964",
-    "ports": "MagSafe 3, 3× Thunderbolt 5, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "72.4 Wh Li-Poly • 1.60 kg",
+    "cpu": "Apple M5 Pro 15-Core or 18-Core SoC (~4.6 GHz)",
+    "ram": "24 / 48 GB Unified Memory (onboard)",
+    "storage": "1 TB / 2 TB onboard SSD",
+    "display": "14.2\" Liquid Retina XDR ProMotion 120 Hz, 3024×1964",
+    "ports": "MagSafe 3, Thunderbolt (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly • ~1.60 kg",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
   },
   {
     "id": "Mac18,1",
     "line": "MacBook Pro",
     "aNum": "A3536",
-    "emc": "9064",
-    "name": "MacBook Pro (14.2-inch, M6, 2026) • EMC 9064",
+    "emc": "9064*",
+    "name": "MacBook Pro (14-inch, M6, Oct/Nov 2026) — A3536 • EMC 9064",
     "year": "2026",
-    "gpu": "Apple M6 GPU",
+    "gpu": "Apple M6 12-Core GPU (dual 16-Core Neural Engine)",
     "maxOs": {
-      "lv": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "en": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe",
-      "uk": "macOS 11 Big Sur – macOS 15 Sequoia / macOS 26 Tahoe"
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
     },
     "notes": {
-      "lv": "MacBook Pro (14.2-inch, M6, 2026) • EMC 9064 (2026). Apgreids, remonts un apkalpošana: diagnostika, dzese, tīrīšana, termopasta, barošanas/portu remonts, macOS uzstādīšana.",
-      "en": "MacBook Pro (14.2-inch, M6, 2026) • EMC 9064 (2026). Upgrades, repair & servicing: diagnostics, cooling, cleaning, thermal paste, power/port repair, macOS installation.",
-      "uk": "MacBook Pro (14.2-inch, M6, 2026) • EMC 9064 (2026). Апгрейд, ремонт та обслуговування: діагностика, охолодження, чищення, термопаста, ремонт живлення/портів, встановлення macOS."
+      "lv": "EMC 9064. EveryMac 2026: MacBook Pro 14\" M6 (A3536, Mac18,1). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/korpusa tīrīšana, akumulatora veselības pārbaude; REM: XDR displeja, akumulatora, MagSafe 3/Thunderbolt 4/HDMI/SD portu un plates remonts.",
+      "en": "EMC 9064. EveryMac 2026: MacBook Pro 14\" M6 (A3536, Mac18,1). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: thermal/chassis cleaning, battery health check; REPAIR: XDR display, battery, MagSafe 3/Thunderbolt 4/HDMI/SD ports & board repair.",
+      "uk": "EMC 9064. EveryMac 2026: MacBook Pro 14\" M6 (A3536, Mac18,1). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: чищення охолодження/корпусу, діагностика АКБ; РЕМОНТ: XDR-дисплея, батареї, портів MagSafe 3/Thunderbolt 4/HDMI/SD та плати."
     },
-    "cpu": "Apple M6 12-Core SoC",
-    "ram": "16 / 24 / 32 GB Unified Memory",
-    "storage": "512 GB – 4 TB onboard SSD",
-    "display": "14.2\" Liquid Retina XDR 3024×1964",
-    "ports": "MagSafe 3, 3× Thunderbolt 4, HDMI 2.1, SDXC, 3.5 mm",
-    "battery": "72.4 Wh Li-Poly • 1.55 kg",
+    "cpu": "Apple M6 12-Core SoC (2 super + 4 performance + 6 efficiency cores, ~4.8 GHz)",
+    "ram": "16 / 24 / 32 GB Unified Memory (onboard)",
+    "storage": "1 TB / 2 TB / 4 TB onboard SSD",
+    "display": "14.2\" Liquid Retina XDR, 3024×1964 (254 ppi, up to 1000 nits sustained / 1600 nits HDR)",
+    "ports": "MagSafe 3, Thunderbolt 4 (USB-C), HDMI, SDXC slot, 3.5 mm headphone jack",
+    "battery": "Integrated Li-Poly (16–24 hrs) • ~1.55 kg (31.26 × 22.12 × 1.55 cm)",
     "winCompat": "no_native_bootcamp",
     "windows": {
       "lv": "",
       "en": "",
       "uk": ""
     },
-    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg"
+    "photo": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "Mac17,14_studio_m5max",
+    "line": "Mac Pro",
+    "aNum": "Mac17,14",
+    "emc": "M5 Max 2026",
+    "name": "Mac Studio (M5 Max, 2026) — Mac17,14 • 2026",
+    "year": "2026",
+    "cpu": "Apple M5 Max 18-Core SoC (~4.6 GHz)",
+    "gpu": "Apple M5 Max 32-Core or 40-Core GPU",
+    "ram": "36 / 48 GB+ Unified Memory (onboard)",
+    "storage": "512 GB – 8 TB onboard SSD",
+    "display": "Supports multi-display output up to 6K / 4K via Thunderbolt 5 & HDMI 2.1",
+    "ports": "4× rear Thunderbolt 5, front USB-C/Thunderbolt 5, 2× USB-A, HDMI 2.1, 10Gb Ethernet, SDXC (UHS-II), Wi-Fi 7, BT 6",
+    "battery": "Internal PSU • 2.7 kg (19.7 × 19.7 × 9.5 cm)",
+    "maxOs": {
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
+    },
+    "winCompat": "no_native_bootcamp",
+    "windows": {
+      "lv": "",
+      "en": "",
+      "uk": ""
+    },
+    "notes": {
+      "lv": "EveryMac 2026: Mac Studio M5 Max (Mac17,14, Wi-Fi 7, BT 6, Thunderbolt 5). Apgreids: ārējie Thunderbolt 5/NVMe masīvi, macOS; APK: dzesēšanas kanālu tīrīšana; REM: Thunderbolt 5/HDMI/SD/10GbE portu, PSU un plates remonts.",
+      "en": "EveryMac 2026: Mac Studio M5 Max (Mac17,14, Wi-Fi 7, BT 6, Thunderbolt 5). Upgrades: external Thunderbolt 5/NVMe arrays, macOS; MAINT: cooling blower cleaning; REPAIR: Thunderbolt 5/HDMI/SD/10GbE ports, PSU & board repair.",
+      "uk": "EveryMac 2026: Mac Studio M5 Max (Mac17,14, Wi-Fi 7, BT 6, Thunderbolt 5). Апгрейд: зовнішні Thunderbolt 5/NVMe масиви, macOS; ТО: чищення турбіни охолодження; РЕМОНТ: портів Thunderbolt 5/HDMI/SD/10GbE, БЖ та плати."
+    },
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "Mac17,15_studio_m5ultra",
+    "line": "Mac Pro",
+    "aNum": "Mac17,15",
+    "emc": "M5 Ultra 2026",
+    "name": "Mac Studio (M5 Ultra, 2026) — Mac17,15 • 2026",
+    "year": "2026",
+    "cpu": "Apple M5 Ultra 30-Core or 36-Core SoC (~4.6 GHz)",
+    "gpu": "Apple M5 Ultra 64-Core or 80-Core GPU (16-Core Neural Engine)",
+    "ram": "96 / 256 / 512 GB Unified Memory (onboard)",
+    "storage": "1 TB – 16 TB SSD (2× internal SSD slots)",
+    "display": "Supports up to 8 displays (6K @ 60 Hz / 4K @ 165 Hz) or up to 4 displays (8K @ 60 Hz / 5K @ 120 Hz / 4K @ 240 Hz)",
+    "ports": "2× front + 4× rear Thunderbolt 5 (120 Gb/s, DisplayPort 2.1), 2× USB-A, HDMI 2.1, 10Gb Ethernet, SDXC (UHS-II), Wi-Fi 7, BT 6",
+    "battery": "480 W max continuous internal PSU • 3.64 kg (19.7 × 19.7 × 9.5 cm)",
+    "maxOs": {
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
+    },
+    "winCompat": "no_native_bootcamp",
+    "windows": {
+      "lv": "",
+      "en": "",
+      "uk": ""
+    },
+    "notes": {
+      "lv": "EveryMac 2026: Mac Studio M5 Ultra (Mac17,15, 30/36 CPU, 64/80 GPU, Wi-Fi 7, BT 6, 480W PSU). Apgreids: ārējie Thunderbolt 5/NVMe masīvi, macOS; APK: dzesēšanas un PSU pārbaude; REM: Thunderbolt 5/HDMI/SD/10GbE portu, PSU un plates remonts.",
+      "en": "EveryMac 2026: Mac Studio M5 Ultra (Mac17,15, 30/36 CPU, 64/80 GPU, Wi-Fi 7, BT 6, 480W PSU). Upgrades: external Thunderbolt 5/NVMe arrays, macOS; MAINT: cooling & PSU check; REPAIR: Thunderbolt 5/HDMI/SD/10GbE ports, PSU & board repair.",
+      "uk": "EveryMac 2026: Mac Studio M5 Ultra (Mac17,15, 30/36 CPU, 64/80 GPU, Wi-Fi 7, BT 6, 480W БЖ). Апгрейд: зовнішні Thunderbolt 5/NVMe масиви, macOS; ТО: перевірка охолодження та БЖ; РЕМОНТ: портів Thunderbolt 5/HDMI/SD/10GbE, БЖ та плати."
+    },
+    "photo": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85"
+  },
+  {
+    "id": "Mac18,2_imac_m6_4p_a3590",
+    "line": "iMac",
+    "aNum": "A3590",
+    "emc": "8975*",
+    "name": "iMac (24-inch, M6, 4 Ports, Oct/Nov 2026) — A3590 • EMC 8975",
+    "year": "2026",
+    "cpu": "Apple M6 12-Core SoC (2 super + 4 performance + 6 efficiency cores, ~4.7 GHz)",
+    "gpu": "Apple M6 12-Core GPU (dual 16-Core Neural Engine, up to 170 GB/s)",
+    "ram": "16 / 24 / 32 GB Unified Memory (onboard)",
+    "storage": "256 GB – 2 TB onboard SSD",
+    "display": "24.0\" Retina IPS (standard or nano-texture option) + up to 2× external 6K @ 60 Hz displays",
+    "ports": "4× Thunderbolt / USB-C ports, 2.5Gb Ethernet (on power brick), 3.5 mm audio, Wi-Fi 7, BT 6",
+    "battery": "External PSU with 2.5Gb Ethernet • 46.1 × 54.7 × 14.7 cm",
+    "maxOs": {
+      "lv": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "en": "macOS 26 Tahoe – macOS 27 Golden Gate",
+      "uk": "macOS 26 Tahoe – macOS 27 Golden Gate"
+    },
+    "winCompat": "no_native_bootcamp",
+    "windows": {
+      "lv": "",
+      "en": "",
+      "uk": ""
+    },
+    "notes": {
+      "lv": "EMC 8975. EveryMac 2026: iMac 24\" M6 12 CPU/12 GPU 4-Port (A3590, Mac18,2, Wi-Fi 7, BT 6). Apgreids: ārējie NVMe/Thunderbolt diski, macOS; APK: dzesēšanas/displeja stiprinājumu apkope; REM: displeja, barošanas bloka, portu un plates remonts.",
+      "en": "EMC 8975. EveryMac 2026: iMac 24\" M6 12 CPU/12 GPU 4-Port (A3590, Mac18,2, Wi-Fi 7, BT 6). Upgrades: external NVMe/Thunderbolt storage, macOS; MAINT: cooling/display mount care; REPAIR: display, PSU, ports & board repair.",
+      "uk": "EMC 8975. EveryMac 2026: iMac 24\" M6 12 CPU/12 GPU 4-Port (A3590, Mac18,2, Wi-Fi 7, BT 6). Апгрейд: зовнішні NVMe/Thunderbolt накопичувачі, macOS; ТО: обслуговування охолодження/кріплень екрана; РЕМОНТ: дисплея, БЖ, портів та плати."
+    },
+    "photo": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1200&q=85"
   }
 ];
 
@@ -6874,7 +6974,7 @@
  lv: {
  heroTitle: "Pulksteņu, auto atslēgu, telefonu, datoru un mātesplašu remonts Rīgā",
  heroSub: "Izvēlieties ierīces kategoriju zemāk, atrodiet savu zīmolu, bateriju vai mātesplati un uzrakstiet mums WhatsApp.",
- openNow: "Atvērts līdz 21:00",
+ openNow: "Atvērts līdz 22:30",
  closedNow: "Pašlaik slēgts",
  closedToday: "Šodien slēgts / brīvdiena",
  syncLabel: "Dati no Google biznesa profila (Brīvības iela 45)",
@@ -6979,7 +7079,7 @@
  en: {
  heroTitle: "Watch, Car Key, Phone, Computer & Motherboard Repair in Riga",
  heroSub: "Select a service category below, find your brand, battery, or motherboard model, and message us on WhatsApp.",
- openNow: "Open until 21:00",
+ openNow: "Open until 22:30",
  closedNow: "Currently closed",
  closedToday: "Closed today / Day off",
  syncLabel: "Synced from Google Business Profile (Brīvības iela 45)",
@@ -7084,7 +7184,7 @@
  uk: {
  heroTitle: "Ремонт годинників, автоключів, телефонів, комп'ютерів та материнських плат у Ризі",
  heroSub: "Оберіть категорію пристрою нижче, знайдіть свій бренд, батарейку або материнську плату та напишіть нам у WhatsApp.",
- openNow: "Відчинено до 21:00",
+ openNow: "Відчинено до 22:30",
  closedNow: "Зараз зачинено",
  closedToday: "Сьогодні вихідний / зачинено",
  syncLabel: "Дані з Google-компанії (Brīvības iela 45)",
@@ -7316,11 +7416,16 @@
 
  function selectCategory(cat) {
  currentCategory = cat;
- document.getElementById("panel-watch").classList.toggle("hidden", cat !== "watch");
- document.getElementById("panel-carkey").classList.toggle("hidden", cat !== "carkey");
- document.getElementById("panel-phone").classList.toggle("hidden", cat !== "phone");
- document.getElementById("panel-pc").classList.toggle("hidden", cat !== "pc");
- document.getElementById("panel-apple").classList.toggle("hidden", cat !== "apple");
+ const pWatch = document.getElementById("panel-watch");
+ const pCarkey = document.getElementById("panel-carkey");
+ const pPhone = document.getElementById("panel-phone");
+ const pPc = document.getElementById("panel-pc");
+ const pApple = document.getElementById("panel-apple");
+ if (pWatch) pWatch.classList.toggle("hidden", cat !== "watch");
+ if (pCarkey) pCarkey.classList.toggle("hidden", cat !== "carkey");
+ if (pPhone) pPhone.classList.toggle("hidden", cat !== "phone");
+ if (pPc) pPc.classList.toggle("hidden", cat !== "pc");
+ if (pApple) pApple.classList.toggle("hidden", cat !== "apple");
 
  const cWatch = document.getElementById("card-watch");
  const cCarkey = document.getElementById("card-carkey");
@@ -7744,6 +7849,29 @@
  populateAppleModelSelect(null);
  }
 
+ 
+ function openApplePhotoModal(url, title, lineLabel) {
+ const modal = document.getElementById("apple-photo-modal");
+ const img = document.getElementById("apple-photo-modal-img");
+ const titleEl = document.getElementById("apple-photo-modal-title");
+ if (!modal || !img) return;
+ const fallback = "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1400&q=90";
+ img.onerror = function () {
+ img.onerror = null;
+ img.src = fallback;
+ };
+ img.src = url || fallback;
+ img.alt = title || "Apple Mac";
+ if (titleEl) titleEl.textContent = title || "";
+ modal.classList.remove("hidden");
+ }
+
+ function closeApplePhotoModal(e) {
+ if (e && e.target && e.currentTarget && e.target !== e.currentTarget) return;
+ const modal = document.getElementById("apple-photo-modal");
+ if (modal) modal.classList.add("hidden");
+ }
+
  function renderAppleModelResult() {
  const sel = document.getElementById("select-apple-model");
  const box = document.getElementById("apple-model-result");
@@ -7807,7 +7935,7 @@
  <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-5 space-y-4">
  <div class="flex flex-wrap items-center justify-between gap-3">
  <div class="flex items-center gap-3.5 min-w-0">
- <button type="button" onclick="openApplePhotoModal('${(model.photo || '').replace(/'/g, "\\'")}', '${(model.name || '').replace(/'/g, "\\'")}')" title="Натисніть, щоб відкрити велике фото" class="group relative w-16 h-14 rounded-xl bg-slate-950 border border-purple-500/40 hover:border-purple-400 overflow-hidden flex items-center justify-center shrink-0 cursor-pointer transition"><img src="${model.photo || ''}" alt="${(model.name || '').replace(/"/g, '&quot;')}" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/MacBook_Pro.jpg/1280px-MacBook_Pro.jpg'" class="w-full h-full object-cover group-hover:scale-105 transition" /></button>
+ <button type="button" onclick="openApplePhotoModal('${(model.photo || '').replace(/'/g, "\'")}', '${(model.name || '').replace(/'/g, "\'")}', '${(model.line || '').replace(/'/g, "\'")}')" title="Натисніть, щоб відкрити велике фото" class="group relative w-28 h-20 rounded-xl bg-slate-950 border border-purple-500/40 hover:border-purple-400 overflow-hidden flex items-center justify-center shrink-0 cursor-pointer transition"><img src="${model.photo || 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85'}" alt="${(model.name || '').replace(/"/g, '&quot;')}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=85'" class="w-full h-full object-cover group-hover:scale-105 transition" /></button>
  <div>
  <div class="text-base sm:text-lg font-extrabold text-white">${model.name}</div>
  <div class="text-xs text-purple-300 font-semibold mt-0.5">${t.appleModelLabel} ${model.aNum} • ${model.id} • ${model.year}</div>
@@ -7941,7 +8069,7 @@
  statusText = t.closedToday;
  } else {
  const openM = timeToMinutes(specialToday.open || "12:00");
- const closeM = timeToMinutes(specialToday.close || "21:00");
+ const closeM = timeToMinutes(specialToday.close || "22:30");
  isOpen = minutesNow >= openM && minutesNow < closeM;
  statusText = isOpen
  ? `${t.openNow.split(" (")[0]} (${specialToday.open}–${specialToday.close})`
@@ -7981,18 +8109,19 @@
  }).join("");
 
  const specialBox = document.getElementById("special-days-box");
- if (gbpScheduleData.specialHours && gbpScheduleData.specialHours.length > 0) {
+ if (specialBox) {
+ const checkHoursLabel = currentLang === "lv"
+ ? "Pārbaudīt aktuālo darba laiku Google Kartēs"
+ : currentLang === "en"
+ ? "Check Current Hours on Google Maps"
+ : "Перевірити актуальний графік роботи в Google Картах";
+ const mapsHoursUrl = gbpScheduleData.mapsCidUrl || "https://maps.google.com/maps?cid=17063052797901337050";
  specialBox.innerHTML = `
- <div class="text-xs font-semibold text-slate-400">${t.specialDaysTitle}</div>
- <div class="flex flex-wrap gap-2">
- ${gbpScheduleData.specialHours.map(s => `
- <span class="text-xs px-2.5 py-1 rounded-lg border ${s.closed ? "bg-rose-500/10 text-rose-300 border-rose-500/30" : "bg-sky-500/10 text-sky-300 border-sky-500/30"}">
- ${s.date}: ${s.closed ? t.closedDayLabel : `${t.specialOpenLabel} (${s.open}–${s.close})`}
- </span>
- `).join("")}
- </div>`;
- } else {
- specialBox.innerHTML = "";
+ <a href="${mapsHoursUrl}" target="_blank" rel="noopener"
+ class="inline-flex items-center gap-1.5 bg-purple-600/20 hover:bg-purple-600/30 text-purple-200 border border-purple-500/40 text-xs font-medium px-2.5 py-1 rounded-lg transition">
+ <span>🕒</span>
+ <span>${checkHoursLabel}</span>
+ </a>`;
  }
  }
 
